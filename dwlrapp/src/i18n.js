@@ -1,0 +1,526 @@
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+
+const resources = {
+  en: {
+    translation: {
+      common: {
+        loading: "Loading...",
+        sign_in: "Sign In",
+        start_monitoring: "Start Monitoring",
+        watch_demo: "Watch Demo",
+        about: "About",
+        features: "Features",
+        help: "Help",
+        contact_us: "Contact Us",
+        privacy_policy: "Privacy Policy",
+        terms_of_service: "Terms of Service",
+        you_are_here: "You are here"
+      },
+      landing: {
+        powerful_tools: "Powerful Tools for Groundwater Monitoring",
+        analyze_data: "Analyze water levels, recharge trends, and resource availability in real-time",
+        station_monitoring: "Station Monitoring",
+        station_monitoring_desc: "Keep track of all DWLR stations and their water level readings seamlessly.",
+        analytics_dashboard: "Analytics Dashboard",
+        analytics_dashboard_desc: "Visualize trends with charts, statistics, and alerts in real-time.",
+        real_time_updates: "Real-time Updates",
+        real_time_updates_desc: "Receive live water level changes and recharge information instantly.",
+        integrations: "Integrations",
+        integrations_desc: "Connect with GIS, reporting tools, and dashboards for enhanced insights.",
+        why_dwlr_monitor: "Why DWLR Monitor?",
+        why_dwlr_monitor_desc: "Designed for researchers, planners, and policymakers, DWLR Monitor helps track groundwater efficiently, evaluate resources, and support sustainable water management initiatives.",
+        real_time_groundwater: "✅ Real-time groundwater monitoring",
+        easy_dashboards: "✅ Easy-to-understand dashboards",
+        decision_support: "✅ Decision support for planning",
+        need_assistance: "Need Assistance?",
+        assistance_desc: "Our team is ready to help you monitor stations, understand trends, and get started quickly.",
+        documentation: "Documentation",
+        documentation_desc: "Step-by-step guides and tutorials",
+        support_chat: "Support Chat",
+        support_chat_desc: "Instant help from our team",
+        video_tutorials: "Video Tutorials",
+        video_tutorials_desc: "Learn the platform with visual guides"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR Stations",
+        welcome: "Groundwater Dashboard",
+        total_active_stations: "Total Active Stations",
+        safe_stations: "Safe Stations ✅",
+        moderate_stations: "Moderate Stations ⚠️",
+        critical_stations: "Critical Stations 🚨",
+        avg_water_level: "Average Water Level (m)",
+        prediction: "Prediction",
+        status_distribution: "Status Distribution",
+        safe: "Safe",
+        moderate: "Moderate",
+        critical: "Critical",
+        water_level_trend: "Water Level Trend (50 days)",
+        latest_water_levels: "Latest Water Levels",
+        live_location_map: "Live Location Map",
+        water_level: "Water Level",
+        rainfall: "Rainfall"
+      },
+      analytics: {
+        analytics_title: "Analytics Dashboard - Coimbatore Groundwater",
+        avg_rainfall: "Average Rainfall (mm)",
+        avg_ph: "Average pH",
+        avg_do: "Average Dissolved Oxygen (mg/L)",
+        predicted_water_level: "Predicted Water Level (m)",
+        water_level_trend_chart: "Water Level Trend",
+        rainfall_vs_water_level: "Rainfall vs Water Level",
+        ph_do_trend: "pH & Dissolved Oxygen Levels"
+      },
+      station: {
+        station_analytics: "Station Analytics",
+        total_records: "Total Records",
+        latest_water_level: "Latest Water Level (m)",
+        ph_level: "pH Level",
+        dissolved_oxygen: "Dissolved Oxygen (mg/L)",
+        rainfall_mm: "Rainfall (mm)",
+        water_rainfall_trend: "Water Level & Rainfall Trend",
+        ph_do_trend_station: "pH & Dissolved Oxygen Trend",
+        historical_data: "Historical Data",
+        date: "Date",
+        do_mg_l: "DO (mg/L)"
+      }
+    }
+  },
+
+  ta: {
+    translation: {
+      common: {
+        loading: "ஏற்றுகிறது...",
+        sign_in: "சைன் இன்",
+        start_monitoring: "மாணிட்டர் தொடங்கு",
+        watch_demo: "டெமோ பார்க்கவும்",
+        about: "பற்றி",
+        features: "அம்சங்கள்",
+        help: "உதவி",
+        contact_us: "எங்களை தொடர்பு கொள்ளவும்",
+        privacy_policy: "தனியுரிமை கொள்கை",
+        terms_of_service: "சேவை விதிமுறைகள்",
+        you_are_here: "நீங்கள் இங்கே உள்ளீர்கள்"
+      },
+      landing: {
+        powerful_tools: "நீர்நிலைக் கண்காணிப்பிற்கான சக்திவாய்ந்த கருவிகள்",
+        analyze_data: "நீரின் அளவுகள், மீள்நிறைவு போக்குகள் மற்றும் வளங்கள் நேரடியாக பகுப்பாய்வு செய்யவும்",
+        station_monitoring: "நிறுவனம் கண்காணிப்பு",
+        station_monitoring_desc: "எல்லா DWLR நிலையங்களையும் மற்றும் அவற்றின் நீர் அளவுகளை சீராக கண்காணிக்கவும்.",
+        analytics_dashboard: "அனலைடிக்ஸ் டாஷ்போர்ட்",
+        analytics_dashboard_desc: "வரைகலர், புள்ளிவிவரங்கள் மற்றும் அறிவிப்புகளை நேரடியாக காண்பிக்கவும்.",
+        real_time_updates: "நேரடி புதுப்பிப்புகள்",
+        real_time_updates_desc: "நீர் நிலை மாற்றங்கள் மற்றும் மீள்நிறைவு தகவல்களை உடனடியாக பெறவும்.",
+        integrations: "இணைப்புகள்",
+        integrations_desc: "GIS, அறிக்கை கருவிகள் மற்றும் டாஷ்போர்டுகளுடன் இணைக்கவும்.",
+        why_dwlr_monitor: "ஏன் DWLR Monitor?",
+        why_dwlr_monitor_desc: "ஆராய்ச்சியாளர்கள், திட்டமிடுவோர் மற்றும் கொள்கை வகிப்பவர்களுக்கு வடிவமைக்கப்பட்டது, DWLR Monitor நீர்நிலையை திறம்பட கண்காணிக்க உதவும்.",
+        real_time_groundwater: "✅ நேரடி நீர்நிலை கண்காணிப்பு",
+        easy_dashboards: "✅ எளிதில் புரிந்துகொள்ளக்கூடிய டாஷ்போர்டுகள்",
+        decision_support: "✅ திட்டமிடல் ஆதரவு",
+        need_assistance: "உதவி தேவை?",
+        assistance_desc: "எங்கள் குழு உங்களுக்கு உதவ தயாராக உள்ளது.",
+        documentation: "ஆவணங்கள்",
+        documentation_desc: "படி படி வழிகாட்டிகள்",
+        support_chat: "ஆதரவு சேட்",
+        support_chat_desc: "உடனடி உதவி",
+        video_tutorials: "வீடியோ கற்கைகள்",
+        video_tutorials_desc: "காணொலி வழிகாட்டிகளுடன் கற்றுக்கொள்ளவும்"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR நிலையங்கள்",
+        welcome: "நீர்நிலைக் டாஷ்போர்ட்",
+        total_active_stations: "சுழற்சி நிலையங்கள் மொத்தம்",
+        safe_stations: "பாதுகாப்பான நிலையங்கள் ✅",
+        moderate_stations: "மிதமான நிலையங்கள் ⚠️",
+        critical_stations: "ஆபத்தான நிலையங்கள் 🚨",
+        avg_water_level: "சராசரி நீர் அளவு (மி)",
+        prediction: "முன்னறிவு",
+        status_distribution: "நிலை பகிர்வு",
+        safe: "பாதுகாப்பான",
+        moderate: "மிதமான",
+        critical: "ஆபத்தான",
+        water_level_trend: "நீர் அளவு போக்கு (50 நாட்கள்)",
+        latest_water_levels: "சமீபத்திய நீர் அளவுகள்",
+        live_location_map: "நேரடி நிலை வரைபடம்",
+        water_level: "நீர் அளவு",
+        rainfall: "மழை"
+      },
+      analytics: {
+        analytics_title: "அனலைடிக்ஸ் டாஷ்போர்ட் - கோயம்புத்தூர் நீர் நிலை",
+        avg_rainfall: "சராசரி மழை (மிமி)",
+        avg_ph: "சராசரி pH",
+        avg_do: "சராசரி கரைக்கப்பட்ட ஆக்ஸிஜன் (மி.கி/எல்)",
+        predicted_water_level: "முன்னறியப்பட்ட நீர் அளவு (மி)",
+        water_level_trend_chart: "நீர் அளவு போக்கு",
+        rainfall_vs_water_level: "மழை vs நீர் அளவு",
+        ph_do_trend: "pH & கரைக்கப்பட்ட ஆக்ஸிஜன் அளவுகள்"
+      },
+      station: {
+        station_analytics: "நிலையம் பகுப்பாய்வு",
+        total_records: "மொத்த பதிவுகள்",
+        latest_water_level: "சமீபத்திய நீர் அளவு (மி)",
+        ph_level: "pH நிலை",
+        dissolved_oxygen: "கரைக்கப்பட்ட ஆக்ஸிஜன் (மி.கி/எல்)",
+        rainfall_mm: "மழை (மிமி)",
+        water_rainfall_trend: "நீர் & மழை போக்கு",
+        ph_do_trend_station: "pH & கரைக்கப்பட்ட ஆக்ஸிஜன் போக்கு",
+        historical_data: "வரலாற்றுத் தரவு",
+        date: "தேதி",
+        do_mg_l: "DO (மி.கி/எல்)"
+      }
+    }
+  },
+
+  hi: {
+    translation: {
+      common: {
+        loading: "लोड हो रहा है...",
+        sign_in: "साइन इन करें",
+        start_monitoring: "निगरानी शुरू करें",
+        watch_demo: "डेमो देखें",
+        about: "के बारे में",
+        features: "विशेषताएँ",
+        help: "मदद",
+        contact_us: "संपर्क करें",
+        privacy_policy: "गोपनीयता नीति",
+        terms_of_service: "सेवा की शर्तें",
+        you_are_here: "आप यहाँ हैं"
+      },
+      landing: {
+        powerful_tools: "भूजल निगरानी के लिए शक्तिशाली उपकरण",
+        analyze_data: "वास्तविक समय में जल स्तर, पुनर्भरण प्रवृत्तियों और संसाधन उपलब्धता का विश्लेषण करें",
+        station_monitoring: "स्टेशन निगरानी",
+        station_monitoring_desc: "सभी DWLR स्टेशनों और उनके जल स्तर रीडिंग्स को सहज रूप से ट्रैक करें।",
+        analytics_dashboard: "विश्लेषण डैशबोर्ड",
+        analytics_dashboard_desc: "चार्ट, आंकड़े और अलर्ट के साथ रुझानों का वास्तविक समय में दृश्यकरण करें।",
+        real_time_updates: "रीयल-टाइम अपडेट्स",
+        real_time_updates_desc: "लाइव जल स्तर परिवर्तन और पुनर्भरण जानकारी तुरंत प्राप्त करें।",
+        integrations: "एकीकरण",
+        integrations_desc: "बेहतर अंतर्दृष्टि के लिए GIS, रिपोर्टिंग टूल और डैशबोर्ड से कनेक्ट करें।",
+        why_dwlr_monitor: "DWLR मॉनिटर क्यों?",
+        why_dwlr_monitor_desc: "शोधकर्ताओं, योजनाकारों और नीति निर्माताओं के लिए डिज़ाइन किया गया, DWLR मॉनिटर भूजल को कुशलतापूर्वक ट्रैक करने, संसाधनों का मूल्यांकन करने और स्थायी जल प्रबंधन पहलों का समर्थन करने में मदद करता है।",
+        real_time_groundwater: "✅ वास्तविक समय भूजल निगरानी",
+        easy_dashboards: "✅ समझने में आसान डैशबोर्ड",
+        decision_support: "✅ योजना के लिए निर्णय समर्थन",
+        need_assistance: "सहायता चाहिए?",
+        assistance_desc: "हमारी टीम आपके स्टेशनों की निगरानी करने, रुझानों को समझने और जल्दी शुरू करने में मदद के लिए तैयार है।",
+        documentation: "प्रलेखन",
+        documentation_desc: "स्टेप-बाय-स्टेप गाइड और ट्यूटोरियल",
+        support_chat: "सहायता चैट",
+        support_chat_desc: "हमारी टीम से तुरंत मदद पाएं",
+        video_tutorials: "वीडियो ट्यूटोरियल्स",
+        video_tutorials_desc: "विज़ुअल गाइड के साथ प्लेटफ़ॉर्म सीखें"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR स्टेशन",
+        welcome: "भूजल डैशबोर्ड",
+        total_active_stations: "कुल सक्रिय स्टेशन",
+        safe_stations: "सुरक्षित स्टेशन ✅",
+        moderate_stations: "मध्यम स्टेशन ⚠️",
+        critical_stations: "गंभीर स्टेशन 🚨",
+        avg_water_level: "औसत जल स्तर (मी)",
+        prediction: "पूर्वानुमान",
+        status_distribution: "स्थिति वितरण",
+        safe: "सुरक्षित",
+        moderate: "मध्यम",
+        critical: "गंभीर",
+        water_level_trend: "जल स्तर प्रवृत्ति (50 दिन)",
+        latest_water_levels: "नवीनतम जल स्तर",
+        live_location_map: "लाइव लोकेशन मैप",
+        water_level: "जल स्तर",
+        rainfall: "वर्षा"
+      },
+      analytics: {
+        analytics_title: "विश्लेषण डैशबोर्ड - कोयम्बटूर भूजल",
+        avg_rainfall: "औसत वर्षा (मिमी)",
+        avg_ph: "औसत pH",
+        avg_do: "औसत घुलित ऑक्सीजन (मि.ग्रा/ली.)",
+        predicted_water_level: "पूर्वानुमानित जल स्तर (मी)",
+        water_level_trend_chart: "जल स्तर प्रवृत्ति",
+        rainfall_vs_water_level: "वर्षा बनाम जल स्तर",
+        ph_do_trend: "pH और घुलित ऑक्सीजन स्तर"
+      },
+      station: {
+        station_analytics: "स्टेशन विश्लेषण",
+        total_records: "कुल रिकॉर्ड",
+        latest_water_level: "नवीनतम जल स्तर (मी)",
+        ph_level: "pH स्तर",
+        dissolved_oxygen: "घुलित ऑक्सीजन (मि.ग्रा/ली.)",
+        rainfall_mm: "वर्षा (मिमी)",
+        water_rainfall_trend: "जल स्तर और वर्षा प्रवृत्ति",
+        ph_do_trend_station: "pH और घुलित ऑक्सीजन प्रवृत्ति",
+        historical_data: "ऐतिहासिक डेटा",
+        date: "तारीख",
+        do_mg_l: "DO (मि.ग्रा/ली.)"
+      }
+    }
+  },
+
+  ml: {
+    translation: {
+      common: {
+        loading: "ലോഡിംഗ്...",
+        sign_in: "സൈൻ ഇൻ",
+        start_monitoring: "നിരീക്ഷണം ആരംഭിക്കുക",
+        watch_demo: "ഡെമോ കാണുക",
+        about: "ബോർതി",
+        features: "സവിശേഷതകൾ",
+        help: "സഹായം",
+        contact_us: "ഞങ്ങളെ ബന്ധപ്പെടുക",
+        privacy_policy: "പ്രൈവസി പോളിസി",
+        terms_of_service: "സർവീസ് നിബന്ധനകൾ",
+        you_are_here: "നിങ്ങൾ ഇവിടെ ഉണ്ട്"
+      },
+      landing: {
+        powerful_tools: "ഭൂജല നിരീക്ഷണത്തിനുള്ള ശക്തമായ ഉപകരണങ്ങൾ",
+        analyze_data: "ജല നിലകൾ, പുനരാരംഭന പ്രവണതകൾ, വിഭവ ലഭ്യത എന്നിവ യഥാർത്ഥ സമയത്ത് വിശകലനം ചെയ്യുക",
+        station_monitoring: "സ്റ്റേഷൻ നിരീക്ഷണം",
+        station_monitoring_desc: "എല്ലാ DWLR സ്റ്റേഷനുകളുടെയും ജല നിരപ്പ് വായനകൾ നിരന്തരം ട്രാക്ക് ചെയ്യുക.",
+        analytics_dashboard: "അനലിറ്റിക്സ് ഡാഷ്‌ബോർഡ്",
+        analytics_dashboard_desc: "ചാർട്ടുകൾ, പിസ്താവുകൾ, അലർട്ടുകൾ എന്നിവയോടെ ട്രെൻഡുകൾ യഥാർത്ഥ സമയത്ത് കാണിക്കുക.",
+        real_time_updates: "യഥാർത്ഥ സമയ അപ്ഡേറ്റുകൾ",
+        real_time_updates_desc: "ജീവിത ജല നിരപ്പ് മാറ്റങ്ങൾ ഉടൻ ലഭിക്കുക.",
+        integrations: "ഇന്റഗ്രേഷനുകൾ",
+        integrations_desc: "GIS, റിപ്പോർട്ടിംഗ് ടൂളുകൾ, ഡാഷ്‌ബോർഡ് എന്നിവയുമായി ബന്ധിപ്പിക്കുക.",
+        why_dwlr_monitor: "എന്തിന് DWLR മോനിറ്റർ?",
+        why_dwlr_monitor_desc: "ഗവേഷകർ, പദ്ധതിയിടുന്നവർ, നയനിർമാതാക്കൾ എന്നിവർക്കായി രൂപകൽപ്പന ചെയ്തത്, DWLR മോനിറ്റർ ഭൂജലം ഫലപ്രദമായി ട്രാക്ക് ചെയ്യാനും, വിഭവങ്ങൾ വിലയിരുത്താനും, സുസ്ഥിര ജല മാനേജ്മെന്റ് പ്രചരണങ്ങളെ പിന്തുണയ്ക്കാനും സഹായിക്കുന്നു.",
+        real_time_groundwater: "✅ യഥാർത്ഥ സമയ ഭൂജലം നിരീക്ഷണം",
+        easy_dashboards: "✅ എളുപ്പത്തിൽ മനസിലാക്കാവുന്ന ഡാഷ്‌ബോർഡ്",
+        decision_support: "✅ പദ്ധതിയിടലിനുള്ള തീരുമാന പിന്തുണ",
+        need_assistance: "സഹായം ആവശ്യമാണോ?",
+        assistance_desc: "സ്റ്റേഷനുകൾ നിരീക്ഷിക്കാൻ, ട്രെൻഡുകൾ മനസിലാക്കാൻ, തുരന്തം ആരംഭിക്കാൻ ഞങ്ങളുടെ ടീം സജ്ജമാണ്.",
+        documentation: "ഡോക്യുമെന്റേഷൻ",
+        documentation_desc: "ചുവടു ചുവടായി ഗൈഡുകൾ, ട്യൂട്ടോറിയൽസ്",
+        support_chat: "സഹായ ചാറ്റ്",
+        support_chat_desc: "ഉടൻ സഹായം",
+        video_tutorials: "വീഡിയോ ട്യൂട്ടോറിയൽസ്",
+        video_tutorials_desc: "വിജ്വൽ ഗൈഡുകളോടെ പ്ലാറ്റ്‌ഫോം പഠിക്കുക"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR സ്റ്റേഷനുകൾ",
+        welcome: "ഭൂജല ഡാഷ്‌ബോർഡ്",
+        total_active_stations: "മൊത്തം സജീവ സ്റ്റേഷനുകൾ",
+        safe_stations: "സുരക്ഷിത സ്റ്റേഷനുകൾ ✅",
+        moderate_stations: "മിതമായ സ്റ്റേഷനുകൾ ⚠️",
+        critical_stations: "ഗുരുതര സ്റ്റേഷനുകൾ 🚨",
+        avg_water_level: " ശരാശരി ജലനിരപ്പ് (m)",
+        prediction: "പ്രകടനം",
+        status_distribution: "നില വിതരണം",
+        safe: "സുരക്ഷിതം",
+        moderate: "മിതം",
+        critical: "ഗുരുതരം",
+        water_level_trend: "ജലനിരപ്പ് പ്രവണത (50 ദിവസം)",
+        latest_water_levels: "സമീപകാല ജലനിരപ്പ്",
+        live_location_map: "ലൈവ് ലൊക്കേഷൻ മാപ്പ്",
+        water_level: "ജലനിരപ്പ്",
+        rainfall: "മഴ"
+      },
+      analytics: {
+        analytics_title: "അനലിറ്റിക്സ് ഡാഷ്‌ബോർഡ് - കോയമ്പത്തൂർ ഭൂജലം",
+        avg_rainfall: "ശരാശരി മഴ (മിമി)",
+        avg_ph: "ശരാശരി pH",
+        avg_do: "ശരാശരി ലയിച്ച ഓക്സിജൻ (mg/L)",
+        predicted_water_level: "പൂർവ്വാഖ്യാനം ചെയ്ത ജലനിരപ്പ് (m)",
+        water_level_trend_chart: "ജലനിരപ്പ് പ്രവണത",
+        rainfall_vs_water_level: "മഴ vs ജലനിരപ്പ്",
+        ph_do_trend: "pH & ലയിച്ച ഓക്സിജൻ നിരക്കുകൾ"
+      },
+      station: {
+        station_analytics: "സ്റ്റേഷൻ അനലിറ്റിക്സ്",
+        total_records: "മൊത്തം രേഖകൾ",
+        latest_water_level: "സമീപകാല ജലനിരപ്പ് (m)",
+        ph_level: "pH നിരക്ക്",
+        dissolved_oxygen: "ലയിച്ച ഓക്സിജൻ (mg/L)",
+        rainfall_mm: "മഴ (മിമി)",
+        water_rainfall_trend: "ജലനിരപ്പ് & മഴ പ്രവണത",
+        ph_do_trend_station: "pH & ലയിച്ച ഓക്സിജൻ പ്രവണത",
+        historical_data: "ചരിത്ര ഡാറ്റ",
+        date: "തീയതി",
+        do_mg_l: "DO (mg/L)"
+      }
+    }
+  },
+
+  kn: {
+    translation: {
+      common: {
+        loading: "ಲೋಡಿಂಗ್...",
+        sign_in: "ಸೈನ್ ಇನ್ ಮಾಡಿ",
+        start_monitoring: "ಮಾನುಿಟರಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ",
+        watch_demo: "ಡೆಮೊ ನೋಡಿ",
+        about: "ಬಗ್ಗೆ",
+        features: "ವೈಶಿಷ್ಟ್ಯಗಳು",
+        help: "ಸಹಾಯ",
+        contact_us: "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+        privacy_policy: "ಗೋಪ್ಯತಾ ನೀತಿ",
+        terms_of_service: "ಸೇವೆಯ ಷರತ್ತುಗಳು",
+        you_are_here: "ನೀವು ಇಲ್ಲಿ ಇದ್ದೀರಿ"
+      },
+      landing: {
+        powerful_tools: "ಭೂಜಲ ಪರಿಶೀಲನೆಗಾಗಿ ಶಕ್ತಿಶಾಲಿ ಉಪಕರಣಗಳು",
+        analyze_data: "ನೀರಿನ ಮಟ್ಟ, ಪುನಃಆರಂಭಣೆಯ ಪ್ರವೃತ್ತಿಗಳು ಮತ್ತು ಸಂಪನ್ಮೂಲ ಲಭ್ಯತೆಯನ್ನು ರಿಯಲ್-ಟೈಮ್‌ನಲ್ಲಿ ವಿಶ್ಲೇಷಿಸಿ",
+        station_monitoring: "ಸ್ಟೇಷನ್ ಮಾನಿಟರಿಂಗ್",
+        station_monitoring_desc: "ಎಲ್ಲಾ DWLR ಸ್ಟೇಶನ್‌ಗಳು ಮತ್ತು ಅವುಗಳ ನೀರಿನ ಮಟ್ಟವನ್ನು ನಿರಂತರವಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.",
+        analytics_dashboard: "ವಿಶ್ಲೇಷಣೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+        analytics_dashboard_desc: "ಚಾರ್ಟ್‌ಗಳು, ಅಂಕಿಅಂಶಗಳು ಮತ್ತು ಅಲರ್ಟ್‌ಗಳೊಂದಿಗೆ ಪ್ರವೃತ್ತಿಗಳನ್ನು ವಾಸ್ತವಿಕ ಸಮಯದಲ್ಲಿ ದೃಶ್ಯಮಾಡಿ.",
+        real_time_updates: "ರಿಯಲ್-ಟೈಮ್ ಅಪ್‌ಡೇಟ್ಸ್",
+        real_time_updates_desc: "ಲೈವ್ ನೀರಿನ ಮಟ್ಟ ಬದಲಾವಣೆಗಳು ಮತ್ತು ಪುನಃಆರಂಭಣೆಯ ಮಾಹಿತಿ ತಕ್ಷಣ ಪಡೆಯಿರಿ.",
+        integrations: "ಇಂಟಿಗ್ರೇಷನ್‌ಗಳು",
+        integrations_desc: "ಮೇಲ್ಮಟ್ಟದ ದೃಷ್ಟಿಕೋನಕ್ಕಾಗಿ GIS, ವರದಿ ಸಾಧನಗಳು ಮತ್ತು ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗಳಿಗೆ ಸಂಪರ್ಕಿಸಿ.",
+        why_dwlr_monitor: "ಏಕೆ DWLR ಮಾನಿಟರ್?",
+        why_dwlr_monitor_desc: "ಶೋಧಕರು, ಯೋಜನಾಕರರು ಮತ್ತು ನೀತಿ ನಿರ್ಧಾರ ತೀರ್ಮಾನಕಾರರಿಗೆ ರೂಪಿಸಲಾಗಿದೆ, DWLR ಮಾನಿಟರ್ ಭೂಜಲವನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಲು, ಸಂಪನ್ಮೂಲಗಳನ್ನು ಅಂಕಿಗಾಣಿಸಲು ಮತ್ತು ಸಸ್ಥಿರ ಜಲ ನಿರ್ವಹಣಾ ಮುಂದಾಳುಗಳನ್ನು ಬೆಂಬಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+        real_time_groundwater: "✅ ರಿಯಲ್-ಟೈಮ್ ಭೂಜಲ ಮಾನಿಟರಿಂಗ್",
+        easy_dashboards: "✅ ಸುಲಭವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬಹುದಾದ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗಳು",
+        decision_support: "✅ ಯೋಜನೆಗಾಗಿ ನಿರ್ಧಾರ ಬೆಂಬಲ",
+        need_assistance: "ಸಹಾಯ ಬೇಕೆ?",
+        assistance_desc: "ನಮ್ಮ ತಂಡವು ಸ್ಟೇಶನ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು, ಪ್ರವೃತ್ತಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ತಕ್ಷಣ ಆರಂಭಿಸಲು ಸಿದ್ಧವಾಗಿದೆ.",
+        documentation: "ಡಾಕ್ಯುಮೆಂಟೇಷನ್",
+        documentation_desc: "ಹಂತ ಹಂತದ ಮಾರ್ಗದರ್ಶನಗಳು ಮತ್ತು ಟ್ಯುಟೋರಿಯಲ್‌ಗಳು",
+        support_chat: "ಬೆಂಬಲ ಚಾಟ್",
+        support_chat_desc: "ನಮ್ಮ ತಂಡದಿಂದ ತಕ್ಷಣ ಸಹಾಯ ಪಡೆಯಿರಿ",
+        video_tutorials: "ವೀಡಿಯೋ ಟ್ಯುಟೋರಿಯಲ್‌ಗಳು",
+        video_tutorials_desc: "ವಿಜುಯಲ್ ಮಾರ್ಗದರ್ಶನಗಳೊಂದಿಗೆ ವೇದಿಕೆಯನ್ನು ಕಲಿಯಿರಿ"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR ಸ್ಟೇಶನ್‌ಗಳು",
+        welcome: "ಭೂಜಲ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+        total_active_stations: "ಒಟ್ಟು ಸಕ್ರಿಯ ಸ್ಟೇಶನ್‌ಗಳು",
+        safe_stations: "ಸುರಕ್ಷಿತ ಸ್ಟೇಶನ್‌ಗಳು ✅",
+        moderate_stations: "ಮಧ್ಯಮ ಸ್ಟೇಶನ್‌ಗಳು ⚠️",
+        critical_stations: "ಗಂಭೀರ ಸ್ಟೇಶನ್‌ಗಳು 🚨",
+        avg_water_level: "ಸರಾಸರಿ ನೀರಿನ ಮಟ್ಟ (m)",
+        prediction: "ಹಣಿಕೆ",
+        status_distribution: "ಸ್ಥಿತಿ ವಿತರಣಾ",
+        safe: "ಸುರಕ್ಷಿತ",
+        moderate: "ಮಧ್ಯಮ",
+        critical: "ಗಂಭೀರ",
+        water_level_trend: "ನೀರಿನ ಮಟ್ಟ ಪ್ರವೃತ್ತಿ (50 ದಿನಗಳು)",
+        latest_water_levels: "ಇತ್ತೀಚಿನ ನೀರಿನ ಮಟ್ಟ",
+        live_location_map: "ಲೈವ್ ಸ್ಥಳ ನಕ್ಷೆ",
+        water_level: "ನೀರಿನ ಮಟ್ಟ",
+        rainfall: "ಮಳೆ"
+      },
+      analytics: {
+        analytics_title: "ವಿಶ್ಲೇಷಣೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ - ಕೊಯಂಬತ್ತೂರ ಭೂಜಲ",
+        avg_rainfall: "ಸರಾಸರಿ ಮಳೆ (ಮಿಮಿ)",
+        avg_ph: "ಸರಾಸರಿ pH",
+        avg_do: "ಸರಾಸರಿ ಕರಗಿದ ಆಕ್ಸಿಜನ್ (mg/L)",
+        predicted_water_level: "ಹಣಿಕೆ ನೀರಿನ ಮಟ್ಟ (m)",
+        water_level_trend_chart: "ನೀರಿನ ಮಟ್ಟ ಪ್ರವೃತ್ತಿ",
+        rainfall_vs_water_level: "ಮಳೆ ವಿರುದ್ಧ ನೀರಿನ ಮಟ್ಟ",
+        ph_do_trend: "pH & ಕರಗಿದ ಆಕ್ಸಿಜನ್ ಮಟ್ಟ"
+      },
+      station: {
+        station_analytics: "ಸ್ಟೇಶನ್ ವಿಶ್ಲೇಷಣೆ",
+        total_records: "ಒಟ್ಟು ದಾಖಲೆಗಳು",
+        latest_water_level: "ಇತ್ತೀಚಿನ ನೀರಿನ ಮಟ್ಟ (m)",
+        ph_level: "pH ಮಟ್ಟ",
+        dissolved_oxygen: "ಕರಗಿದ ಆಕ್ಸಿಜನ್ (mg/L)",
+        rainfall_mm: "ಮಳೆ (ಮಿಮಿ)",
+        water_rainfall_trend: "ನೀರಿನ ಮಟ್ಟ & ಮಳೆ ಪ್ರವೃತ್ತಿ",
+        ph_do_trend_station: "pH & ಕರಗಿದ ಆಕ್ಸಿಜನ್ ಪ್ರವೃತ್ತಿ",
+        historical_data: "ಇತಿಹಾಸದ ಡೇಟಾ",
+        date: "ದಿನಾಂಕ",
+        do_mg_l: "DO (mg/L)"
+      }
+    }
+  },
+
+  te: {
+    translation: {
+      common: {
+        loading: "లోడ్ అవుతోంది...",
+        sign_in: "సైన్ ఇన్ చేయండి",
+        start_monitoring: "మానిటరింగ్ ప్రారంభించండి",
+        watch_demo: "డెమో చూడండి",
+        about: "గురించి",
+        features: "ఫీచర్లు",
+        help: "సహాయం",
+        contact_us: "మమ్మల్ని సంప్రదించండి",
+        privacy_policy: "ప్రైవసీ పాలసీ",
+        terms_of_service: "సేవా నిబంధనలు",
+        you_are_here: "మీరు ఇక్కడ ఉన్నారు"
+      },
+      landing: {
+        powerful_tools: "భూగర్భ జల పరిశీలన కోసం శక్తివంతమైన సాధనాలు",
+        analyze_data: "నీటి స్థాయిలు, రీచార్జ్ ట్రెండ్స్ మరియు వనరుల లభ్యతను రియల్-టైమ్‌లో విశ్లేషించండి",
+        station_monitoring: "స్టేషన్ మానిటరింగ్",
+        station_monitoring_desc: "అన్ని DWLR స్టేషన్లను మరియు వాటి నీటి స్థాయి రీడింగ్స్‌ను సులభంగా ట్రాక్ చేయండి.",
+        analytics_dashboard: "అనలిటిక్స్ డ్యాష్‌బోర్డు",
+        analytics_dashboard_desc: "చార్ట్లు, గణాంకాలు, అలర్ట్లతో ట్రెండ్స్‌ను రియల్-టైమ్‌లో వీక్షించండి.",
+        real_time_updates: "రియల్-టైమ్ నవీకరణలు",
+        real_time_updates_desc: "లైవ్ నీటి స్థాయి మార్పులు మరియు రీచార్జ్ సమాచారం తక్షణమే పొందండి.",
+        integrations: "ఇంటిగ్రేషన్లు",
+        integrations_desc: "అధికంగా అవగాహన కోసం GIS, రిపోర్ట్ టూల్స్ మరియు డ్యాష్‌బోర్డ్లకు కనెక్ట్ అవ్వండి.",
+        why_dwlr_monitor: "DWLR మానిటర్ ఎందుకు?",
+        why_dwlr_monitor_desc: "పరిశోధకులు, ప్లానర్లు, పాలసీ నిర్ణయకర్తల కోసం రూపొందించబడింది, DWLR మానిటర్ భూగర్భ జలాన్ని సమర్థవంతంగా ట్రాక్ చేయడానికి, వనరులను మూల్యాంకనం చేయడానికి మరియు స్థిరమైన జల నిర్వహణ ప్రయత్నాలను మద్దతు ఇవ్వడానికి సహాయపడుతుంది.",
+        real_time_groundwater: "✅ రియల్-టైమ్ భూగర్భ జల పరిశీలన",
+        easy_dashboards: "✅ సులభంగా అర్థం చేసుకునే డ్యాష్‌బోర్డ్లు",
+        decision_support: "✅ ప్లానింగ్ కోసం నిర్ణయ మద్దతు",
+        need_assistance: "సహాయం కావాలా?",
+        assistance_desc: "మా జట్టు స్టేషన్లను పరిశీలించడానికి, ట్రెండ్లను అర్థం చేసుకోవడానికి, త్వరగా ప్రారంభించడానికి సిద్ధంగా ఉంది.",
+        documentation: "డాక్యుమెంటేషన్",
+        documentation_desc: "దశల వారీ మార్గదర్శకాలు, ట్యుటోరియల్స్",
+        support_chat: "సహాయం చాట్",
+        support_chat_desc: "మా జట్టు నుండి తక్షణ సహాయం పొందండి",
+        video_tutorials: "వీడియో ట్యుటోరియల్స్",
+        video_tutorials_desc: "విజువల్ మార్గదర్శకాలతో ప్లాట్‌ఫారమ్ నేర్చుకోండి"
+      },
+      dashboard: {
+        dwlr_stations: "DWLR స్టేషన్లు",
+        welcome: "భూగర్భ జల డ్యాష్‌బోర్డు",
+        total_active_stations: "మొత్తం సక్రియ స్టేషన్లు",
+        safe_stations: "సురక్షిత స్టేషన్లు ✅",
+        moderate_stations: "మధ్యస్థ స్టేషన్లు ⚠️",
+        critical_stations: "సీరియస్ స్టేషన్లు 🚨",
+        avg_water_level: "సగటు నీటి స్థాయి (m)",
+        prediction: "భవిష్యదృష్టి",
+        status_distribution: "స్థితి పంపిణీ",
+        safe: "సురక్షితం",
+        moderate: "మధ్యస్థం",
+        critical: "తీవ్రమైనది",
+        water_level_trend: "నీటి స్థాయి ట్రెండ్ (50 రోజులు)",
+        latest_water_levels: "తాజా నీటి స్థాయి",
+        live_location_map: "లైవ్ లొకేషన్ మ్యాప్",
+        water_level: "నీటి స్థాయి",
+        rainfall: "వర్షం"
+      },
+      analytics: {
+        analytics_title: "అనలిటిక్స్ డ్యాష్‌బోర్డు - కోయంబతూర్ భూగర్భ జలాలు",
+        avg_rainfall: "సగటు వర్షపాతం (mm)",
+        avg_ph: "సగటు pH",
+        avg_do: "సగటు కరిగిన ఆక్సిజన్ (mg/L)",
+        predicted_water_level: "అంచనా నీటి స్థాయి (m)",
+        water_level_trend_chart: "నీటి స్థాయి ట్రెండ్",
+        rainfall_vs_water_level: "వర్షం vs నీటి స్థాయి",
+        ph_do_trend: "pH & కరిగిన ఆక్సిజన్ స్థాయిలు"
+      },
+      station: {
+        station_analytics: "స్టేషన్ అనలిటిక్స్",
+        total_records: "మొత్తం రికార్డులు",
+        latest_water_level: "తాజా నీటి స్థాయి (m)",
+        ph_level: "pH స్థాయి",
+        dissolved_oxygen: "కరిగిన ఆక్సిజన్ (mg/L)",
+        rainfall_mm: "వర్షం (mm)",
+        water_rainfall_trend: "నీటి స్థాయి & వర్షం ట్రెండ్",
+        ph_do_trend_station: "pH & కరిగిన ఆక్సిజన్ ట్రెండ్",
+        historical_data: "చారిత్రక డేటా",
+        date: "తేదీ",
+        do_mg_l: "DO (mg/L)"
+      }
+    }
+  }
+
+};
+
+i18n.use(initReactI18next).init({
+  resources,
+  lng: "en",
+  fallbackLng: "en",
+  interpolation: {
+    escapeValue: false
+  }
+});
+
+export default i18n;

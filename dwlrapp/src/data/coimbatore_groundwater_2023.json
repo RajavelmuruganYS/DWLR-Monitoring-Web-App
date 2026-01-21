@@ -1,0 +1,2922 @@
+[
+  {
+    "date": "2023-01-01",
+    "waterLevel": 3.183,
+    "temperature": 32.54,
+    "rainfall": 29.38,
+    "pH": 7.26,
+    "dissolvedOxygen": 7.23
+  },
+  {
+    "date": "2023-01-02",
+    "waterLevel": 2.808,
+    "temperature": 28.32,
+    "rainfall": 33.8,
+    "pH": 7.35,
+    "dissolvedOxygen": 6.86
+  },
+  {
+    "date": "2023-01-03",
+    "waterLevel": 3.44,
+    "temperature": 30.47,
+    "rainfall": 30.9,
+    "pH": 7.42,
+    "dissolvedOxygen": 7.36
+  },
+  {
+    "date": "2023-01-04",
+    "waterLevel": 2.346,
+    "temperature": 27.41,
+    "rainfall": 25.65,
+    "pH": 6.81,
+    "dissolvedOxygen": 6.82
+  },
+  {
+    "date": "2023-01-05",
+    "waterLevel": 3.216,
+    "temperature": 33.53,
+    "rainfall": 46.51,
+    "pH": 7.14,
+    "dissolvedOxygen": 7.59
+  },
+  {
+    "date": "2023-01-06",
+    "waterLevel": 3.48,
+    "temperature": 33.88,
+    "rainfall": 11.51,
+    "pH": 7.01,
+    "dissolvedOxygen": 7.75
+  },
+  {
+    "date": "2023-01-07",
+    "waterLevel": 2.737,
+    "temperature": 27.66,
+    "rainfall": 29.99,
+    "pH": 7.0,
+    "dissolvedOxygen": 7.42
+  },
+  {
+    "date": "2023-01-08",
+    "waterLevel": 2.036,
+    "temperature": 31.31,
+    "rainfall": 28.25,
+    "pH": 7.08,
+    "dissolvedOxygen": 8.58
+  },
+  {
+    "date": "2023-01-09",
+    "waterLevel": 2.195,
+    "temperature": 28.1,
+    "rainfall": 40.7,
+    "pH": 7.45,
+    "dissolvedOxygen": 8.09
+  },
+  {
+    "date": "2023-01-10",
+    "waterLevel": 2.61,
+    "temperature": 31.28,
+    "rainfall": 16.38,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.27
+  },
+  {
+    "date": "2023-01-11",
+    "waterLevel": 2.492,
+    "temperature": 32.78,
+    "rainfall": 28.21,
+    "pH": 6.93,
+    "dissolvedOxygen": 7.13
+  },
+  {
+    "date": "2023-01-12",
+    "waterLevel": 2.492,
+    "temperature": 34.35,
+    "rainfall": 19.68,
+    "pH": 7.02,
+    "dissolvedOxygen": 7.12
+  },
+  {
+    "date": "2023-01-13",
+    "waterLevel": 2.106,
+    "temperature": 28.14,
+    "rainfall": 40.1,
+    "pH": 7.08,
+    "dissolvedOxygen": 7.44
+  },
+  {
+    "date": "2023-01-14",
+    "waterLevel": 2.647,
+    "temperature": 27.76,
+    "rainfall": 32.35,
+    "pH": 6.83,
+    "dissolvedOxygen": 7.99
+  },
+  {
+    "date": "2023-01-15",
+    "waterLevel": 2.503,
+    "temperature": 31.8,
+    "rainfall": 32.59,
+    "pH": 7.3,
+    "dissolvedOxygen": 7.22
+  },
+  {
+    "date": "2023-01-16",
+    "waterLevel": 3.433,
+    "temperature": 30.21,
+    "rainfall": 2.63,
+    "pH": 7.41,
+    "dissolvedOxygen": 8.96
+  },
+  {
+    "date": "2023-01-17",
+    "waterLevel": 2.465,
+    "temperature": 28.77,
+    "rainfall": 12.84,
+    "pH": 6.95,
+    "dissolvedOxygen": 7.58
+  },
+  {
+    "date": "2023-01-18",
+    "waterLevel": 2.976,
+    "temperature": 30.93,
+    "rainfall": 17.83,
+    "pH": 6.91,
+    "dissolvedOxygen": 8.41
+  },
+  {
+    "date": "2023-01-19",
+    "waterLevel": 2.385,
+    "temperature": 25.84,
+    "rainfall": 45.84,
+    "pH": 6.82,
+    "dissolvedOxygen": 8.17
+  },
+  {
+    "date": "2023-01-20",
+    "waterLevel": 2.769,
+    "temperature": 25.32,
+    "rainfall": 2.68,
+    "pH": 7.21,
+    "dissolvedOxygen": 7.49
+  },
+  {
+    "date": "2023-01-21",
+    "waterLevel": 3.022,
+    "temperature": 25.01,
+    "rainfall": 42.98,
+    "pH": 7.31,
+    "dissolvedOxygen": 7.04
+  },
+  {
+    "date": "2023-01-22",
+    "waterLevel": 3.374,
+    "temperature": 29.68,
+    "rainfall": 30.34,
+    "pH": 6.95,
+    "dissolvedOxygen": 6.63
+  },
+  {
+    "date": "2023-01-23",
+    "waterLevel": 2.211,
+    "temperature": 28.85,
+    "rainfall": 47.78,
+    "pH": 7.42,
+    "dissolvedOxygen": 8.74
+  },
+  {
+    "date": "2023-01-24",
+    "waterLevel": 2.965,
+    "temperature": 34.69,
+    "rainfall": 2.23,
+    "pH": 7.19,
+    "dissolvedOxygen": 8.76
+  },
+  {
+    "date": "2023-01-25",
+    "waterLevel": 3.268,
+    "temperature": 28.49,
+    "rainfall": 24.5,
+    "pH": 7.18,
+    "dissolvedOxygen": 8.0
+  },
+  {
+    "date": "2023-01-26",
+    "waterLevel": 2.263,
+    "temperature": 29.77,
+    "rainfall": 19.01,
+    "pH": 7.4,
+    "dissolvedOxygen": 7.4
+  },
+  {
+    "date": "2023-01-27",
+    "waterLevel": 2.754,
+    "temperature": 27.39,
+    "rainfall": 49.61,
+    "pH": 7.26,
+    "dissolvedOxygen": 7.69
+  },
+  {
+    "date": "2023-01-28",
+    "waterLevel": 2.45,
+    "temperature": 33.67,
+    "rainfall": 22.19,
+    "pH": 7.39,
+    "dissolvedOxygen": 6.82
+  },
+  {
+    "date": "2023-01-29",
+    "waterLevel": 3.269,
+    "temperature": 29.13,
+    "rainfall": 20.85,
+    "pH": 7.17,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-01-30",
+    "waterLevel": 2.654,
+    "temperature": 31.66,
+    "rainfall": 24.37,
+    "pH": 6.89,
+    "dissolvedOxygen": 7.51
+  },
+  {
+    "date": "2023-01-31",
+    "waterLevel": 2.441,
+    "temperature": 31.93,
+    "rainfall": 39.42,
+    "pH": 7.13,
+    "dissolvedOxygen": 8.41
+  },
+  {
+    "date": "2023-02-01",
+    "waterLevel": 2.204,
+    "temperature": 32.28,
+    "rainfall": 26.98,
+    "pH": 6.97,
+    "dissolvedOxygen": 6.59
+  },
+  {
+    "date": "2023-02-02",
+    "waterLevel": 2.534,
+    "temperature": 29.08,
+    "rainfall": 20.46,
+    "pH": 7.0,
+    "dissolvedOxygen": 7.3
+  },
+  {
+    "date": "2023-02-03",
+    "waterLevel": 2.267,
+    "temperature": 26.53,
+    "rainfall": 26.95,
+    "pH": 7.33,
+    "dissolvedOxygen": 8.77
+  },
+  {
+    "date": "2023-02-04",
+    "waterLevel": 2.633,
+    "temperature": 28.15,
+    "rainfall": 44.2,
+    "pH": 7.47,
+    "dissolvedOxygen": 6.77
+  },
+  {
+    "date": "2023-02-05",
+    "waterLevel": 3.25,
+    "temperature": 34.45,
+    "rainfall": 24.59,
+    "pH": 6.86,
+    "dissolvedOxygen": 7.81
+  },
+  {
+    "date": "2023-02-06",
+    "waterLevel": 3.251,
+    "temperature": 27.48,
+    "rainfall": 28.4,
+    "pH": 6.88,
+    "dissolvedOxygen": 8.08
+  },
+  {
+    "date": "2023-02-07",
+    "waterLevel": 3.452,
+    "temperature": 26.77,
+    "rainfall": 24.86,
+    "pH": 6.83,
+    "dissolvedOxygen": 7.1
+  },
+  {
+    "date": "2023-02-08",
+    "waterLevel": 2.219,
+    "temperature": 33.37,
+    "rainfall": 29.98,
+    "pH": 7.49,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-02-09",
+    "waterLevel": 3.433,
+    "temperature": 29.58,
+    "rainfall": 31.63,
+    "pH": 6.9,
+    "dissolvedOxygen": 7.05
+  },
+  {
+    "date": "2023-02-10",
+    "waterLevel": 2.203,
+    "temperature": 29.27,
+    "rainfall": 48.81,
+    "pH": 7.3,
+    "dissolvedOxygen": 6.56
+  },
+  {
+    "date": "2023-02-11",
+    "waterLevel": 2.057,
+    "temperature": 29.39,
+    "rainfall": 1.31,
+    "pH": 6.81,
+    "dissolvedOxygen": 6.64
+  },
+  {
+    "date": "2023-02-12",
+    "waterLevel": 2.315,
+    "temperature": 29.3,
+    "rainfall": 40.52,
+    "pH": 7.05,
+    "dissolvedOxygen": 7.75
+  },
+  {
+    "date": "2023-02-13",
+    "waterLevel": 3.314,
+    "temperature": 30.02,
+    "rainfall": 30.39,
+    "pH": 7.01,
+    "dissolvedOxygen": 8.02
+  },
+  {
+    "date": "2023-02-14",
+    "waterLevel": 2.777,
+    "temperature": 33.01,
+    "rainfall": 47.71,
+    "pH": 7.13,
+    "dissolvedOxygen": 6.9
+  },
+  {
+    "date": "2023-02-15",
+    "waterLevel": 3.071,
+    "temperature": 30.87,
+    "rainfall": 41.11,
+    "pH": 7.02,
+    "dissolvedOxygen": 8.1
+  },
+  {
+    "date": "2023-02-16",
+    "waterLevel": 2.247,
+    "temperature": 29.73,
+    "rainfall": 14.22,
+    "pH": 7.41,
+    "dissolvedOxygen": 8.05
+  },
+  {
+    "date": "2023-02-17",
+    "waterLevel": 2.336,
+    "temperature": 27.34,
+    "rainfall": 43.97,
+    "pH": 7.4,
+    "dissolvedOxygen": 6.69
+  },
+  {
+    "date": "2023-02-18",
+    "waterLevel": 3.008,
+    "temperature": 26.41,
+    "rainfall": 38.98,
+    "pH": 7.49,
+    "dissolvedOxygen": 7.41
+  },
+  {
+    "date": "2023-02-19",
+    "waterLevel": 3.455,
+    "temperature": 30.36,
+    "rainfall": 44.31,
+    "pH": 7.22,
+    "dissolvedOxygen": 7.96
+  },
+  {
+    "date": "2023-02-20",
+    "waterLevel": 3.001,
+    "temperature": 30.32,
+    "rainfall": 43.1,
+    "pH": 7.07,
+    "dissolvedOxygen": 6.78
+  },
+  {
+    "date": "2023-02-21",
+    "waterLevel": 2.571,
+    "temperature": 32.71,
+    "rainfall": 12.72,
+    "pH": 7.3,
+    "dissolvedOxygen": 6.96
+  },
+  {
+    "date": "2023-02-22",
+    "waterLevel": 2.762,
+    "temperature": 26.32,
+    "rainfall": 49.65,
+    "pH": 7.04,
+    "dissolvedOxygen": 6.96
+  },
+  {
+    "date": "2023-02-23",
+    "waterLevel": 2.821,
+    "temperature": 34.77,
+    "rainfall": 37.21,
+    "pH": 7.16,
+    "dissolvedOxygen": 7.59
+  },
+  {
+    "date": "2023-02-24",
+    "waterLevel": 2.441,
+    "temperature": 28.06,
+    "rainfall": 35.3,
+    "pH": 7.04,
+    "dissolvedOxygen": 6.92
+  },
+  {
+    "date": "2023-02-25",
+    "waterLevel": 2.833,
+    "temperature": 33.47,
+    "rainfall": 32.58,
+    "pH": 7.22,
+    "dissolvedOxygen": 6.94
+  },
+  {
+    "date": "2023-02-26",
+    "waterLevel": 2.689,
+    "temperature": 29.39,
+    "rainfall": 2.49,
+    "pH": 7.08,
+    "dissolvedOxygen": 8.74
+  },
+  {
+    "date": "2023-02-27",
+    "waterLevel": 3.096,
+    "temperature": 34.44,
+    "rainfall": 19.8,
+    "pH": 7.44,
+    "dissolvedOxygen": 8.13
+  },
+  {
+    "date": "2023-02-28",
+    "waterLevel": 3.232,
+    "temperature": 29.8,
+    "rainfall": 28.84,
+    "pH": 7.41,
+    "dissolvedOxygen": 7.81
+  },
+  {
+    "date": "2023-03-01",
+    "waterLevel": 2.766,
+    "temperature": 27.84,
+    "rainfall": 11.35,
+    "pH": 7.08,
+    "dissolvedOxygen": 6.65
+  },
+  {
+    "date": "2023-03-02",
+    "waterLevel": 3.462,
+    "temperature": 34.01,
+    "rainfall": 38.4,
+    "pH": 6.82,
+    "dissolvedOxygen": 7.02
+  },
+  {
+    "date": "2023-03-03",
+    "waterLevel": 3.028,
+    "temperature": 29.43,
+    "rainfall": 47.12,
+    "pH": 7.3,
+    "dissolvedOxygen": 7.59
+  },
+  {
+    "date": "2023-03-04",
+    "waterLevel": 2.808,
+    "temperature": 28.13,
+    "rainfall": 20.83,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.29
+  },
+  {
+    "date": "2023-03-05",
+    "waterLevel": 2.786,
+    "temperature": 30.5,
+    "rainfall": 18.32,
+    "pH": 6.93,
+    "dissolvedOxygen": 8.42
+  },
+  {
+    "date": "2023-03-06",
+    "waterLevel": 2.661,
+    "temperature": 25.45,
+    "rainfall": 32.41,
+    "pH": 7.21,
+    "dissolvedOxygen": 7.45
+  },
+  {
+    "date": "2023-03-07",
+    "waterLevel": 3.087,
+    "temperature": 30.38,
+    "rainfall": 26.06,
+    "pH": 7.06,
+    "dissolvedOxygen": 8.54
+  },
+  {
+    "date": "2023-03-08",
+    "waterLevel": 3.198,
+    "temperature": 29.47,
+    "rainfall": 14.01,
+    "pH": 7.5,
+    "dissolvedOxygen": 7.69
+  },
+  {
+    "date": "2023-03-09",
+    "waterLevel": 2.142,
+    "temperature": 32.93,
+    "rainfall": 40.98,
+    "pH": 7.43,
+    "dissolvedOxygen": 8.39
+  },
+  {
+    "date": "2023-03-10",
+    "waterLevel": 2.054,
+    "temperature": 29.57,
+    "rainfall": 15.06,
+    "pH": 7.07,
+    "dissolvedOxygen": 8.94
+  },
+  {
+    "date": "2023-03-11",
+    "waterLevel": 3.385,
+    "temperature": 33.82,
+    "rainfall": 35.47,
+    "pH": 7.18,
+    "dissolvedOxygen": 8.63
+  },
+  {
+    "date": "2023-03-12",
+    "waterLevel": 2.569,
+    "temperature": 26.16,
+    "rainfall": 38.57,
+    "pH": 7.2,
+    "dissolvedOxygen": 8.59
+  },
+  {
+    "date": "2023-03-13",
+    "waterLevel": 2.139,
+    "temperature": 30.06,
+    "rainfall": 30.26,
+    "pH": 7.07,
+    "dissolvedOxygen": 7.96
+  },
+  {
+    "date": "2023-03-14",
+    "waterLevel": 2.067,
+    "temperature": 25.85,
+    "rainfall": 37.93,
+    "pH": 6.84,
+    "dissolvedOxygen": 8.13
+  },
+  {
+    "date": "2023-03-15",
+    "waterLevel": 2.954,
+    "temperature": 34.2,
+    "rainfall": 14.44,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.12
+  },
+  {
+    "date": "2023-03-16",
+    "waterLevel": 3.177,
+    "temperature": 26.98,
+    "rainfall": 37.75,
+    "pH": 7.41,
+    "dissolvedOxygen": 6.76
+  },
+  {
+    "date": "2023-03-17",
+    "waterLevel": 2.255,
+    "temperature": 34.77,
+    "rainfall": 10.37,
+    "pH": 7.0,
+    "dissolvedOxygen": 7.62
+  },
+  {
+    "date": "2023-03-18",
+    "waterLevel": 2.869,
+    "temperature": 30.29,
+    "rainfall": 35.37,
+    "pH": 7.17,
+    "dissolvedOxygen": 6.87
+  },
+  {
+    "date": "2023-03-19",
+    "waterLevel": 2.683,
+    "temperature": 34.52,
+    "rainfall": 28.79,
+    "pH": 6.87,
+    "dissolvedOxygen": 7.87
+  },
+  {
+    "date": "2023-03-20",
+    "waterLevel": 3.042,
+    "temperature": 30.37,
+    "rainfall": 37.32,
+    "pH": 7.31,
+    "dissolvedOxygen": 6.89
+  },
+  {
+    "date": "2023-03-21",
+    "waterLevel": 2.897,
+    "temperature": 29.52,
+    "rainfall": 1.06,
+    "pH": 6.97,
+    "dissolvedOxygen": 6.91
+  },
+  {
+    "date": "2023-03-22",
+    "waterLevel": 2.296,
+    "temperature": 26.23,
+    "rainfall": 26.73,
+    "pH": 7.2,
+    "dissolvedOxygen": 6.99
+  },
+  {
+    "date": "2023-03-23",
+    "waterLevel": 2.085,
+    "temperature": 25.64,
+    "rainfall": 17.82,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.36
+  },
+  {
+    "date": "2023-03-24",
+    "waterLevel": 3.076,
+    "temperature": 33.08,
+    "rainfall": 48.46,
+    "pH": 7.07,
+    "dissolvedOxygen": 8.96
+  },
+  {
+    "date": "2023-03-25",
+    "waterLevel": 2.358,
+    "temperature": 33.03,
+    "rainfall": 34.43,
+    "pH": 6.81,
+    "dissolvedOxygen": 6.81
+  },
+  {
+    "date": "2023-03-26",
+    "waterLevel": 2.269,
+    "temperature": 26.83,
+    "rainfall": 29.9,
+    "pH": 7.05,
+    "dissolvedOxygen": 8.04
+  },
+  {
+    "date": "2023-03-27",
+    "waterLevel": 2.21,
+    "temperature": 30.02,
+    "rainfall": 11.77,
+    "pH": 7.01,
+    "dissolvedOxygen": 8.35
+  },
+  {
+    "date": "2023-03-28",
+    "waterLevel": 3.296,
+    "temperature": 32.34,
+    "rainfall": 35.13,
+    "pH": 7.12,
+    "dissolvedOxygen": 6.9
+  },
+  {
+    "date": "2023-03-29",
+    "waterLevel": 2.704,
+    "temperature": 28.13,
+    "rainfall": 40.4,
+    "pH": 7.17,
+    "dissolvedOxygen": 7.83
+  },
+  {
+    "date": "2023-03-30",
+    "waterLevel": 3.413,
+    "temperature": 30.48,
+    "rainfall": 46.78,
+    "pH": 7.06,
+    "dissolvedOxygen": 6.9
+  },
+  {
+    "date": "2023-03-31",
+    "waterLevel": 2.725,
+    "temperature": 28.67,
+    "rainfall": 34.32,
+    "pH": 7.43,
+    "dissolvedOxygen": 8.69
+  },
+  {
+    "date": "2023-04-01",
+    "waterLevel": 2.05,
+    "temperature": 31.65,
+    "rainfall": 4.45,
+    "pH": 7.42,
+    "dissolvedOxygen": 7.93
+  },
+  {
+    "date": "2023-04-02",
+    "waterLevel": 2.685,
+    "temperature": 30.29,
+    "rainfall": 4.7,
+    "pH": 7.24,
+    "dissolvedOxygen": 8.74
+  },
+  {
+    "date": "2023-04-03",
+    "waterLevel": 2.766,
+    "temperature": 32.0,
+    "rainfall": 27.14,
+    "pH": 7.1,
+    "dissolvedOxygen": 8.78
+  },
+  {
+    "date": "2023-04-04",
+    "waterLevel": 2.263,
+    "temperature": 30.57,
+    "rainfall": 37.35,
+    "pH": 7.28,
+    "dissolvedOxygen": 7.84
+  },
+  {
+    "date": "2023-04-05",
+    "waterLevel": 2.596,
+    "temperature": 27.92,
+    "rainfall": 34.79,
+    "pH": 6.8,
+    "dissolvedOxygen": 8.34
+  },
+  {
+    "date": "2023-04-06",
+    "waterLevel": 2.413,
+    "temperature": 30.59,
+    "rainfall": 9.47,
+    "pH": 7.29,
+    "dissolvedOxygen": 7.37
+  },
+  {
+    "date": "2023-04-07",
+    "waterLevel": 2.306,
+    "temperature": 30.35,
+    "rainfall": 10.22,
+    "pH": 7.48,
+    "dissolvedOxygen": 7.47
+  },
+  {
+    "date": "2023-04-08",
+    "waterLevel": 2.189,
+    "temperature": 32.84,
+    "rainfall": 13.43,
+    "pH": 7.08,
+    "dissolvedOxygen": 7.31
+  },
+  {
+    "date": "2023-04-09",
+    "waterLevel": 3.017,
+    "temperature": 26.1,
+    "rainfall": 17.09,
+    "pH": 7.12,
+    "dissolvedOxygen": 7.38
+  },
+  {
+    "date": "2023-04-10",
+    "waterLevel": 3.205,
+    "temperature": 30.87,
+    "rainfall": 28.7,
+    "pH": 7.1,
+    "dissolvedOxygen": 7.0
+  },
+  {
+    "date": "2023-04-11",
+    "waterLevel": 2.99,
+    "temperature": 30.81,
+    "rainfall": 45.76,
+    "pH": 6.81,
+    "dissolvedOxygen": 7.14
+  },
+  {
+    "date": "2023-04-12",
+    "waterLevel": 2.225,
+    "temperature": 32.88,
+    "rainfall": 20.8,
+    "pH": 6.86,
+    "dissolvedOxygen": 7.0
+  },
+  {
+    "date": "2023-04-13",
+    "waterLevel": 3.123,
+    "temperature": 30.87,
+    "rainfall": 43.79,
+    "pH": 6.83,
+    "dissolvedOxygen": 8.84
+  },
+  {
+    "date": "2023-04-14",
+    "waterLevel": 2.516,
+    "temperature": 27.82,
+    "rainfall": 4.47,
+    "pH": 7.29,
+    "dissolvedOxygen": 7.15
+  },
+  {
+    "date": "2023-04-15",
+    "waterLevel": 2.979,
+    "temperature": 29.97,
+    "rainfall": 36.57,
+    "pH": 7.31,
+    "dissolvedOxygen": 7.08
+  },
+  {
+    "date": "2023-04-16",
+    "waterLevel": 2.204,
+    "temperature": 34.33,
+    "rainfall": 20.97,
+    "pH": 7.41,
+    "dissolvedOxygen": 7.4
+  },
+  {
+    "date": "2023-04-17",
+    "waterLevel": 3.397,
+    "temperature": 34.97,
+    "rainfall": 34.72,
+    "pH": 7.24,
+    "dissolvedOxygen": 8.42
+  },
+  {
+    "date": "2023-04-18",
+    "waterLevel": 3.147,
+    "temperature": 34.85,
+    "rainfall": 49.23,
+    "pH": 7.47,
+    "dissolvedOxygen": 7.89
+  },
+  {
+    "date": "2023-04-19",
+    "waterLevel": 2.317,
+    "temperature": 28.25,
+    "rainfall": 36.25,
+    "pH": 7.28,
+    "dissolvedOxygen": 7.82
+  },
+  {
+    "date": "2023-04-20",
+    "waterLevel": 2.807,
+    "temperature": 33.44,
+    "rainfall": 1.16,
+    "pH": 6.89,
+    "dissolvedOxygen": 7.28
+  },
+  {
+    "date": "2023-04-21",
+    "waterLevel": 2.087,
+    "temperature": 28.25,
+    "rainfall": 20.95,
+    "pH": 7.17,
+    "dissolvedOxygen": 6.54
+  },
+  {
+    "date": "2023-04-22",
+    "waterLevel": 2.434,
+    "temperature": 25.96,
+    "rainfall": 44.73,
+    "pH": 7.21,
+    "dissolvedOxygen": 7.3
+  },
+  {
+    "date": "2023-04-23",
+    "waterLevel": 3.343,
+    "temperature": 34.84,
+    "rainfall": 45.0,
+    "pH": 7.49,
+    "dissolvedOxygen": 8.85
+  },
+  {
+    "date": "2023-04-24",
+    "waterLevel": 3.186,
+    "temperature": 28.38,
+    "rainfall": 35.77,
+    "pH": 7.18,
+    "dissolvedOxygen": 7.16
+  },
+  {
+    "date": "2023-04-25",
+    "waterLevel": 2.348,
+    "temperature": 31.64,
+    "rainfall": 21.12,
+    "pH": 7.29,
+    "dissolvedOxygen": 7.46
+  },
+  {
+    "date": "2023-04-26",
+    "waterLevel": 2.206,
+    "temperature": 27.18,
+    "rainfall": 29.33,
+    "pH": 6.94,
+    "dissolvedOxygen": 6.79
+  },
+  {
+    "date": "2023-04-27",
+    "waterLevel": 2.754,
+    "temperature": 29.97,
+    "rainfall": 16.46,
+    "pH": 7.08,
+    "dissolvedOxygen": 8.26
+  },
+  {
+    "date": "2023-04-28",
+    "waterLevel": 2.284,
+    "temperature": 28.34,
+    "rainfall": 13.59,
+    "pH": 7.11,
+    "dissolvedOxygen": 8.45
+  },
+  {
+    "date": "2023-04-29",
+    "waterLevel": 2.978,
+    "temperature": 25.01,
+    "rainfall": 26.28,
+    "pH": 7.28,
+    "dissolvedOxygen": 6.58
+  },
+  {
+    "date": "2023-04-30",
+    "waterLevel": 3.044,
+    "temperature": 33.35,
+    "rainfall": 12.9,
+    "pH": 7.19,
+    "dissolvedOxygen": 8.13
+  },
+  {
+    "date": "2023-05-01",
+    "waterLevel": 2.105,
+    "temperature": 30.23,
+    "rainfall": 17.77,
+    "pH": 7.08,
+    "dissolvedOxygen": 6.51
+  },
+  {
+    "date": "2023-05-02",
+    "waterLevel": 2.519,
+    "temperature": 33.02,
+    "rainfall": 22.1,
+    "pH": 6.94,
+    "dissolvedOxygen": 7.7
+  },
+  {
+    "date": "2023-05-03",
+    "waterLevel": 2.812,
+    "temperature": 34.48,
+    "rainfall": 33.39,
+    "pH": 7.27,
+    "dissolvedOxygen": 6.94
+  },
+  {
+    "date": "2023-05-04",
+    "waterLevel": 3.493,
+    "temperature": 26.69,
+    "rainfall": 45.45,
+    "pH": 7.38,
+    "dissolvedOxygen": 6.69
+  },
+  {
+    "date": "2023-05-05",
+    "waterLevel": 2.317,
+    "temperature": 27.06,
+    "rainfall": 0.6,
+    "pH": 7.3,
+    "dissolvedOxygen": 8.29
+  },
+  {
+    "date": "2023-05-06",
+    "waterLevel": 2.048,
+    "temperature": 29.0,
+    "rainfall": 13.03,
+    "pH": 7.29,
+    "dissolvedOxygen": 8.98
+  },
+  {
+    "date": "2023-05-07",
+    "waterLevel": 2.466,
+    "temperature": 30.73,
+    "rainfall": 17.86,
+    "pH": 6.89,
+    "dissolvedOxygen": 8.98
+  },
+  {
+    "date": "2023-05-08",
+    "waterLevel": 2.234,
+    "temperature": 25.23,
+    "rainfall": 8.69,
+    "pH": 6.85,
+    "dissolvedOxygen": 7.75
+  },
+  {
+    "date": "2023-05-09",
+    "waterLevel": 3.15,
+    "temperature": 29.71,
+    "rainfall": 44.43,
+    "pH": 6.86,
+    "dissolvedOxygen": 7.46
+  },
+  {
+    "date": "2023-05-10",
+    "waterLevel": 2.128,
+    "temperature": 32.0,
+    "rainfall": 24.46,
+    "pH": 7.07,
+    "dissolvedOxygen": 8.77
+  },
+  {
+    "date": "2023-05-11",
+    "waterLevel": 2.087,
+    "temperature": 25.79,
+    "rainfall": 37.47,
+    "pH": 7.46,
+    "dissolvedOxygen": 6.69
+  },
+  {
+    "date": "2023-05-12",
+    "waterLevel": 2.738,
+    "temperature": 31.99,
+    "rainfall": 25.01,
+    "pH": 7.43,
+    "dissolvedOxygen": 7.11
+  },
+  {
+    "date": "2023-05-13",
+    "waterLevel": 3.128,
+    "temperature": 26.94,
+    "rainfall": 19.39,
+    "pH": 7.2,
+    "dissolvedOxygen": 8.67
+  },
+  {
+    "date": "2023-05-14",
+    "waterLevel": 2.626,
+    "temperature": 29.86,
+    "rainfall": 43.46,
+    "pH": 6.94,
+    "dissolvedOxygen": 7.36
+  },
+  {
+    "date": "2023-05-15",
+    "waterLevel": 2.841,
+    "temperature": 27.76,
+    "rainfall": 16.88,
+    "pH": 7.06,
+    "dissolvedOxygen": 8.08
+  },
+  {
+    "date": "2023-05-16",
+    "waterLevel": 2.232,
+    "temperature": 33.0,
+    "rainfall": 8.43,
+    "pH": 7.27,
+    "dissolvedOxygen": 8.1
+  },
+  {
+    "date": "2023-05-17",
+    "waterLevel": 2.522,
+    "temperature": 26.74,
+    "rainfall": 10.73,
+    "pH": 7.47,
+    "dissolvedOxygen": 7.25
+  },
+  {
+    "date": "2023-05-18",
+    "waterLevel": 2.275,
+    "temperature": 28.44,
+    "rainfall": 36.74,
+    "pH": 7.31,
+    "dissolvedOxygen": 8.53
+  },
+  {
+    "date": "2023-05-19",
+    "waterLevel": 2.049,
+    "temperature": 26.03,
+    "rainfall": 13.35,
+    "pH": 7.28,
+    "dissolvedOxygen": 8.6
+  },
+  {
+    "date": "2023-05-20",
+    "waterLevel": 3.258,
+    "temperature": 26.36,
+    "rainfall": 21.31,
+    "pH": 6.95,
+    "dissolvedOxygen": 7.01
+  },
+  {
+    "date": "2023-05-21",
+    "waterLevel": 3.064,
+    "temperature": 34.3,
+    "rainfall": 23.47,
+    "pH": 6.96,
+    "dissolvedOxygen": 6.57
+  },
+  {
+    "date": "2023-05-22",
+    "waterLevel": 2.413,
+    "temperature": 31.99,
+    "rainfall": 3.71,
+    "pH": 7.15,
+    "dissolvedOxygen": 8.41
+  },
+  {
+    "date": "2023-05-23",
+    "waterLevel": 2.643,
+    "temperature": 27.57,
+    "rainfall": 13.88,
+    "pH": 7.03,
+    "dissolvedOxygen": 7.83
+  },
+  {
+    "date": "2023-05-24",
+    "waterLevel": 2.378,
+    "temperature": 33.97,
+    "rainfall": 19.44,
+    "pH": 7.38,
+    "dissolvedOxygen": 7.05
+  },
+  {
+    "date": "2023-05-25",
+    "waterLevel": 2.942,
+    "temperature": 32.53,
+    "rainfall": 41.91,
+    "pH": 7.36,
+    "dissolvedOxygen": 7.28
+  },
+  {
+    "date": "2023-05-26",
+    "waterLevel": 2.643,
+    "temperature": 26.17,
+    "rainfall": 1.05,
+    "pH": 7.4,
+    "dissolvedOxygen": 7.13
+  },
+  {
+    "date": "2023-05-27",
+    "waterLevel": 3.171,
+    "temperature": 28.78,
+    "rainfall": 34.24,
+    "pH": 7.34,
+    "dissolvedOxygen": 8.65
+  },
+  {
+    "date": "2023-05-28",
+    "waterLevel": 2.681,
+    "temperature": 33.17,
+    "rainfall": 18.61,
+    "pH": 7.36,
+    "dissolvedOxygen": 8.96
+  },
+  {
+    "date": "2023-05-29",
+    "waterLevel": 3.05,
+    "temperature": 34.94,
+    "rainfall": 48.41,
+    "pH": 7.06,
+    "dissolvedOxygen": 7.68
+  },
+  {
+    "date": "2023-05-30",
+    "waterLevel": 3.389,
+    "temperature": 28.14,
+    "rainfall": 44.7,
+    "pH": 7.31,
+    "dissolvedOxygen": 8.13
+  },
+  {
+    "date": "2023-05-31",
+    "waterLevel": 3.265,
+    "temperature": 25.1,
+    "rainfall": 5.01,
+    "pH": 6.96,
+    "dissolvedOxygen": 7.69
+  },
+  {
+    "date": "2023-06-01",
+    "waterLevel": 2.901,
+    "temperature": 28.32,
+    "rainfall": 45.83,
+    "pH": 7.22,
+    "dissolvedOxygen": 7.2
+  },
+  {
+    "date": "2023-06-02",
+    "waterLevel": 2.823,
+    "temperature": 26.68,
+    "rainfall": 24.95,
+    "pH": 7.1,
+    "dissolvedOxygen": 7.42
+  },
+  {
+    "date": "2023-06-03",
+    "waterLevel": 3.488,
+    "temperature": 33.13,
+    "rainfall": 3.73,
+    "pH": 6.94,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-06-04",
+    "waterLevel": 2.511,
+    "temperature": 28.83,
+    "rainfall": 29.12,
+    "pH": 7.41,
+    "dissolvedOxygen": 8.19
+  },
+  {
+    "date": "2023-06-05",
+    "waterLevel": 3.45,
+    "temperature": 28.11,
+    "rainfall": 40.72,
+    "pH": 7.39,
+    "dissolvedOxygen": 8.4
+  },
+  {
+    "date": "2023-06-06",
+    "waterLevel": 2.998,
+    "temperature": 28.55,
+    "rainfall": 13.74,
+    "pH": 7.17,
+    "dissolvedOxygen": 8.54
+  },
+  {
+    "date": "2023-06-07",
+    "waterLevel": 2.113,
+    "temperature": 33.48,
+    "rainfall": 23.15,
+    "pH": 7.38,
+    "dissolvedOxygen": 8.88
+  },
+  {
+    "date": "2023-06-08",
+    "waterLevel": 2.437,
+    "temperature": 25.66,
+    "rainfall": 2.79,
+    "pH": 7.11,
+    "dissolvedOxygen": 7.01
+  },
+  {
+    "date": "2023-06-09",
+    "waterLevel": 2.254,
+    "temperature": 26.85,
+    "rainfall": 12.58,
+    "pH": 7.06,
+    "dissolvedOxygen": 7.25
+  },
+  {
+    "date": "2023-06-10",
+    "waterLevel": 2.935,
+    "temperature": 27.93,
+    "rainfall": 15.77,
+    "pH": 7.1,
+    "dissolvedOxygen": 6.64
+  },
+  {
+    "date": "2023-06-11",
+    "waterLevel": 3.231,
+    "temperature": 31.27,
+    "rainfall": 26.18,
+    "pH": 7.02,
+    "dissolvedOxygen": 7.86
+  },
+  {
+    "date": "2023-06-12",
+    "waterLevel": 2.622,
+    "temperature": 31.54,
+    "rainfall": 14.66,
+    "pH": 6.86,
+    "dissolvedOxygen": 7.49
+  },
+  {
+    "date": "2023-06-13",
+    "waterLevel": 2.09,
+    "temperature": 28.63,
+    "rainfall": 44.9,
+    "pH": 7.35,
+    "dissolvedOxygen": 6.56
+  },
+  {
+    "date": "2023-06-14",
+    "waterLevel": 2.775,
+    "temperature": 30.17,
+    "rainfall": 38.6,
+    "pH": 6.86,
+    "dissolvedOxygen": 7.2
+  },
+  {
+    "date": "2023-06-15",
+    "waterLevel": 2.14,
+    "temperature": 34.85,
+    "rainfall": 37.8,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.28
+  },
+  {
+    "date": "2023-06-16",
+    "waterLevel": 3.251,
+    "temperature": 31.68,
+    "rainfall": 35.93,
+    "pH": 7.26,
+    "dissolvedOxygen": 7.78
+  },
+  {
+    "date": "2023-06-17",
+    "waterLevel": 2.709,
+    "temperature": 34.04,
+    "rainfall": 8.37,
+    "pH": 6.81,
+    "dissolvedOxygen": 7.33
+  },
+  {
+    "date": "2023-06-18",
+    "waterLevel": 2.424,
+    "temperature": 32.22,
+    "rainfall": 5.95,
+    "pH": 7.26,
+    "dissolvedOxygen": 8.94
+  },
+  {
+    "date": "2023-06-19",
+    "waterLevel": 2.735,
+    "temperature": 34.67,
+    "rainfall": 23.76,
+    "pH": 7.49,
+    "dissolvedOxygen": 7.74
+  },
+  {
+    "date": "2023-06-20",
+    "waterLevel": 2.346,
+    "temperature": 32.15,
+    "rainfall": 13.14,
+    "pH": 7.13,
+    "dissolvedOxygen": 6.62
+  },
+  {
+    "date": "2023-06-21",
+    "waterLevel": 2.179,
+    "temperature": 28.47,
+    "rainfall": 32.59,
+    "pH": 7.14,
+    "dissolvedOxygen": 7.52
+  },
+  {
+    "date": "2023-06-22",
+    "waterLevel": 2.597,
+    "temperature": 30.61,
+    "rainfall": 0.81,
+    "pH": 7.35,
+    "dissolvedOxygen": 6.7
+  },
+  {
+    "date": "2023-06-23",
+    "waterLevel": 2.151,
+    "temperature": 30.33,
+    "rainfall": 17.32,
+    "pH": 7.45,
+    "dissolvedOxygen": 6.63
+  },
+  {
+    "date": "2023-06-24",
+    "waterLevel": 2.182,
+    "temperature": 34.05,
+    "rainfall": 41.29,
+    "pH": 7.08,
+    "dissolvedOxygen": 6.73
+  },
+  {
+    "date": "2023-06-25",
+    "waterLevel": 2.104,
+    "temperature": 33.04,
+    "rainfall": 18.4,
+    "pH": 7.12,
+    "dissolvedOxygen": 8.34
+  },
+  {
+    "date": "2023-06-26",
+    "waterLevel": 3.493,
+    "temperature": 32.38,
+    "rainfall": 34.77,
+    "pH": 7.25,
+    "dissolvedOxygen": 8.27
+  },
+  {
+    "date": "2023-06-27",
+    "waterLevel": 2.188,
+    "temperature": 25.24,
+    "rainfall": 7.11,
+    "pH": 7.45,
+    "dissolvedOxygen": 8.7
+  },
+  {
+    "date": "2023-06-28",
+    "waterLevel": 2.859,
+    "temperature": 32.29,
+    "rainfall": 5.17,
+    "pH": 6.8,
+    "dissolvedOxygen": 7.05
+  },
+  {
+    "date": "2023-06-29",
+    "waterLevel": 2.124,
+    "temperature": 25.82,
+    "rainfall": 6.7,
+    "pH": 6.96,
+    "dissolvedOxygen": 8.98
+  },
+  {
+    "date": "2023-06-30",
+    "waterLevel": 3.073,
+    "temperature": 32.39,
+    "rainfall": 30.4,
+    "pH": 7.48,
+    "dissolvedOxygen": 6.66
+  },
+  {
+    "date": "2023-07-01",
+    "waterLevel": 3.069,
+    "temperature": 27.58,
+    "rainfall": 44.24,
+    "pH": 6.88,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-07-02",
+    "waterLevel": 2.962,
+    "temperature": 29.6,
+    "rainfall": 25.86,
+    "pH": 7.5,
+    "dissolvedOxygen": 6.85
+  },
+  {
+    "date": "2023-07-03",
+    "waterLevel": 2.911,
+    "temperature": 29.45,
+    "rainfall": 11.39,
+    "pH": 7.48,
+    "dissolvedOxygen": 7.22
+  },
+  {
+    "date": "2023-07-04",
+    "waterLevel": 2.905,
+    "temperature": 27.34,
+    "rainfall": 2.63,
+    "pH": 7.42,
+    "dissolvedOxygen": 7.2
+  },
+  {
+    "date": "2023-07-05",
+    "waterLevel": 2.613,
+    "temperature": 31.78,
+    "rainfall": 47.79,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.02
+  },
+  {
+    "date": "2023-07-06",
+    "waterLevel": 2.841,
+    "temperature": 28.41,
+    "rainfall": 10.47,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.49
+  },
+  {
+    "date": "2023-07-07",
+    "waterLevel": 2.773,
+    "temperature": 29.83,
+    "rainfall": 36.3,
+    "pH": 7.14,
+    "dissolvedOxygen": 8.48
+  },
+  {
+    "date": "2023-07-08",
+    "waterLevel": 2.801,
+    "temperature": 28.32,
+    "rainfall": 12.06,
+    "pH": 7.17,
+    "dissolvedOxygen": 8.17
+  },
+  {
+    "date": "2023-07-09",
+    "waterLevel": 3.026,
+    "temperature": 26.72,
+    "rainfall": 5.86,
+    "pH": 6.96,
+    "dissolvedOxygen": 7.67
+  },
+  {
+    "date": "2023-07-10",
+    "waterLevel": 2.218,
+    "temperature": 34.64,
+    "rainfall": 23.37,
+    "pH": 7.5,
+    "dissolvedOxygen": 8.5
+  },
+  {
+    "date": "2023-07-11",
+    "waterLevel": 2.1,
+    "temperature": 33.62,
+    "rainfall": 21.94,
+    "pH": 6.84,
+    "dissolvedOxygen": 7.24
+  },
+  {
+    "date": "2023-07-12",
+    "waterLevel": 2.303,
+    "temperature": 34.43,
+    "rainfall": 35.28,
+    "pH": 7.36,
+    "dissolvedOxygen": 7.83
+  },
+  {
+    "date": "2023-07-13",
+    "waterLevel": 3.108,
+    "temperature": 25.31,
+    "rainfall": 20.64,
+    "pH": 7.3,
+    "dissolvedOxygen": 7.26
+  },
+  {
+    "date": "2023-07-14",
+    "waterLevel": 2.679,
+    "temperature": 27.32,
+    "rainfall": 49.14,
+    "pH": 7.15,
+    "dissolvedOxygen": 6.83
+  },
+  {
+    "date": "2023-07-15",
+    "waterLevel": 2.904,
+    "temperature": 25.89,
+    "rainfall": 35.81,
+    "pH": 7.05,
+    "dissolvedOxygen": 7.36
+  },
+  {
+    "date": "2023-07-16",
+    "waterLevel": 2.416,
+    "temperature": 27.7,
+    "rainfall": 48.18,
+    "pH": 7.11,
+    "dissolvedOxygen": 8.37
+  },
+  {
+    "date": "2023-07-17",
+    "waterLevel": 3.282,
+    "temperature": 27.39,
+    "rainfall": 3.18,
+    "pH": 7.16,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-07-18",
+    "waterLevel": 3.285,
+    "temperature": 26.84,
+    "rainfall": 2.96,
+    "pH": 6.87,
+    "dissolvedOxygen": 8.55
+  },
+  {
+    "date": "2023-07-19",
+    "waterLevel": 2.082,
+    "temperature": 28.23,
+    "rainfall": 35.21,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.46
+  },
+  {
+    "date": "2023-07-20",
+    "waterLevel": 2.134,
+    "temperature": 34.5,
+    "rainfall": 10.5,
+    "pH": 7.2,
+    "dissolvedOxygen": 6.67
+  },
+  {
+    "date": "2023-07-21",
+    "waterLevel": 2.505,
+    "temperature": 34.47,
+    "rainfall": 47.17,
+    "pH": 7.39,
+    "dissolvedOxygen": 8.99
+  },
+  {
+    "date": "2023-07-22",
+    "waterLevel": 3.077,
+    "temperature": 25.01,
+    "rainfall": 6.76,
+    "pH": 7.22,
+    "dissolvedOxygen": 7.51
+  },
+  {
+    "date": "2023-07-23",
+    "waterLevel": 2.325,
+    "temperature": 33.61,
+    "rainfall": 13.42,
+    "pH": 7.49,
+    "dissolvedOxygen": 8.95
+  },
+  {
+    "date": "2023-07-24",
+    "waterLevel": 2.283,
+    "temperature": 34.57,
+    "rainfall": 18.83,
+    "pH": 7.24,
+    "dissolvedOxygen": 7.19
+  },
+  {
+    "date": "2023-07-25",
+    "waterLevel": 2.71,
+    "temperature": 26.75,
+    "rainfall": 43.33,
+    "pH": 7.16,
+    "dissolvedOxygen": 6.95
+  },
+  {
+    "date": "2023-07-26",
+    "waterLevel": 2.364,
+    "temperature": 31.86,
+    "rainfall": 19.39,
+    "pH": 6.96,
+    "dissolvedOxygen": 8.28
+  },
+  {
+    "date": "2023-07-27",
+    "waterLevel": 3.363,
+    "temperature": 34.98,
+    "rainfall": 13.76,
+    "pH": 7.46,
+    "dissolvedOxygen": 6.79
+  },
+  {
+    "date": "2023-07-28",
+    "waterLevel": 3.142,
+    "temperature": 33.49,
+    "rainfall": 35.9,
+    "pH": 7.05,
+    "dissolvedOxygen": 8.74
+  },
+  {
+    "date": "2023-07-29",
+    "waterLevel": 2.697,
+    "temperature": 31.08,
+    "rainfall": 49.72,
+    "pH": 7.49,
+    "dissolvedOxygen": 7.67
+  },
+  {
+    "date": "2023-07-30",
+    "waterLevel": 2.01,
+    "temperature": 32.84,
+    "rainfall": 21.69,
+    "pH": 7.49,
+    "dissolvedOxygen": 6.85
+  },
+  {
+    "date": "2023-07-31",
+    "waterLevel": 2.21,
+    "temperature": 28.55,
+    "rainfall": 32.45,
+    "pH": 7.36,
+    "dissolvedOxygen": 7.81
+  },
+  {
+    "date": "2023-08-01",
+    "waterLevel": 2.247,
+    "temperature": 30.64,
+    "rainfall": 30.01,
+    "pH": 6.94,
+    "dissolvedOxygen": 8.6
+  },
+  {
+    "date": "2023-08-02",
+    "waterLevel": 2.594,
+    "temperature": 26.01,
+    "rainfall": 32.41,
+    "pH": 7.02,
+    "dissolvedOxygen": 7.44
+  },
+  {
+    "date": "2023-08-03",
+    "waterLevel": 3.169,
+    "temperature": 32.42,
+    "rainfall": 4.92,
+    "pH": 6.91,
+    "dissolvedOxygen": 6.69
+  },
+  {
+    "date": "2023-08-04",
+    "waterLevel": 3.11,
+    "temperature": 34.13,
+    "rainfall": 29.43,
+    "pH": 7.36,
+    "dissolvedOxygen": 8.59
+  },
+  {
+    "date": "2023-08-05",
+    "waterLevel": 2.188,
+    "temperature": 31.41,
+    "rainfall": 3.39,
+    "pH": 7.45,
+    "dissolvedOxygen": 6.99
+  },
+  {
+    "date": "2023-08-06",
+    "waterLevel": 2.326,
+    "temperature": 33.29,
+    "rainfall": 9.54,
+    "pH": 7.06,
+    "dissolvedOxygen": 7.82
+  },
+  {
+    "date": "2023-08-07",
+    "waterLevel": 2.456,
+    "temperature": 32.07,
+    "rainfall": 6.24,
+    "pH": 6.91,
+    "dissolvedOxygen": 8.75
+  },
+  {
+    "date": "2023-08-08",
+    "waterLevel": 2.182,
+    "temperature": 26.76,
+    "rainfall": 24.03,
+    "pH": 7.43,
+    "dissolvedOxygen": 7.33
+  },
+  {
+    "date": "2023-08-09",
+    "waterLevel": 2.656,
+    "temperature": 34.98,
+    "rainfall": 14.96,
+    "pH": 7.01,
+    "dissolvedOxygen": 7.13
+  },
+  {
+    "date": "2023-08-10",
+    "waterLevel": 2.621,
+    "temperature": 30.28,
+    "rainfall": 6.34,
+    "pH": 6.96,
+    "dissolvedOxygen": 8.63
+  },
+  {
+    "date": "2023-08-11",
+    "waterLevel": 3.069,
+    "temperature": 31.56,
+    "rainfall": 18.72,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.22
+  },
+  {
+    "date": "2023-08-12",
+    "waterLevel": 2.517,
+    "temperature": 27.97,
+    "rainfall": 31.92,
+    "pH": 6.82,
+    "dissolvedOxygen": 8.54
+  },
+  {
+    "date": "2023-08-13",
+    "waterLevel": 2.141,
+    "temperature": 31.43,
+    "rainfall": 34.1,
+    "pH": 7.32,
+    "dissolvedOxygen": 8.96
+  },
+  {
+    "date": "2023-08-14",
+    "waterLevel": 3.072,
+    "temperature": 31.44,
+    "rainfall": 12.73,
+    "pH": 7.44,
+    "dissolvedOxygen": 8.31
+  },
+  {
+    "date": "2023-08-15",
+    "waterLevel": 2.36,
+    "temperature": 34.37,
+    "rainfall": 27.08,
+    "pH": 7.43,
+    "dissolvedOxygen": 7.02
+  },
+  {
+    "date": "2023-08-16",
+    "waterLevel": 2.777,
+    "temperature": 33.79,
+    "rainfall": 13.15,
+    "pH": 7.18,
+    "dissolvedOxygen": 8.17
+  },
+  {
+    "date": "2023-08-17",
+    "waterLevel": 3.362,
+    "temperature": 29.47,
+    "rainfall": 43.72,
+    "pH": 7.1,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-08-18",
+    "waterLevel": 2.778,
+    "temperature": 33.76,
+    "rainfall": 17.35,
+    "pH": 7.36,
+    "dissolvedOxygen": 8.77
+  },
+  {
+    "date": "2023-08-19",
+    "waterLevel": 2.439,
+    "temperature": 33.73,
+    "rainfall": 24.14,
+    "pH": 7.19,
+    "dissolvedOxygen": 7.21
+  },
+  {
+    "date": "2023-08-20",
+    "waterLevel": 2.336,
+    "temperature": 26.1,
+    "rainfall": 16.98,
+    "pH": 7.18,
+    "dissolvedOxygen": 8.55
+  },
+  {
+    "date": "2023-08-21",
+    "waterLevel": 2.571,
+    "temperature": 26.86,
+    "rainfall": 9.5,
+    "pH": 7.11,
+    "dissolvedOxygen": 7.23
+  },
+  {
+    "date": "2023-08-22",
+    "waterLevel": 2.075,
+    "temperature": 33.76,
+    "rainfall": 13.35,
+    "pH": 6.9,
+    "dissolvedOxygen": 7.82
+  },
+  {
+    "date": "2023-08-23",
+    "waterLevel": 2.556,
+    "temperature": 34.23,
+    "rainfall": 0.75,
+    "pH": 7.03,
+    "dissolvedOxygen": 8.13
+  },
+  {
+    "date": "2023-08-24",
+    "waterLevel": 2.265,
+    "temperature": 30.19,
+    "rainfall": 42.61,
+    "pH": 7.07,
+    "dissolvedOxygen": 6.89
+  },
+  {
+    "date": "2023-08-25",
+    "waterLevel": 3.004,
+    "temperature": 31.42,
+    "rainfall": 44.66,
+    "pH": 7.01,
+    "dissolvedOxygen": 6.64
+  },
+  {
+    "date": "2023-08-26",
+    "waterLevel": 3.124,
+    "temperature": 33.95,
+    "rainfall": 49.78,
+    "pH": 7.33,
+    "dissolvedOxygen": 7.35
+  },
+  {
+    "date": "2023-08-27",
+    "waterLevel": 2.423,
+    "temperature": 28.15,
+    "rainfall": 48.92,
+    "pH": 7.28,
+    "dissolvedOxygen": 7.45
+  },
+  {
+    "date": "2023-08-28",
+    "waterLevel": 2.311,
+    "temperature": 33.08,
+    "rainfall": 7.23,
+    "pH": 7.15,
+    "dissolvedOxygen": 8.79
+  },
+  {
+    "date": "2023-08-29",
+    "waterLevel": 3.339,
+    "temperature": 32.68,
+    "rainfall": 6.12,
+    "pH": 7.37,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-08-30",
+    "waterLevel": 2.501,
+    "temperature": 32.76,
+    "rainfall": 36.24,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.44
+  },
+  {
+    "date": "2023-08-31",
+    "waterLevel": 2.398,
+    "temperature": 32.11,
+    "rainfall": 46.69,
+    "pH": 7.1,
+    "dissolvedOxygen": 7.15
+  },
+  {
+    "date": "2023-09-01",
+    "waterLevel": 3.26,
+    "temperature": 26.36,
+    "rainfall": 32.06,
+    "pH": 7.19,
+    "dissolvedOxygen": 6.63
+  },
+  {
+    "date": "2023-09-02",
+    "waterLevel": 3.228,
+    "temperature": 26.82,
+    "rainfall": 43.09,
+    "pH": 7.25,
+    "dissolvedOxygen": 8.32
+  },
+  {
+    "date": "2023-09-03",
+    "waterLevel": 2.782,
+    "temperature": 30.43,
+    "rainfall": 36.64,
+    "pH": 7.17,
+    "dissolvedOxygen": 6.69
+  },
+  {
+    "date": "2023-09-04",
+    "waterLevel": 3.347,
+    "temperature": 26.09,
+    "rainfall": 27.37,
+    "pH": 6.94,
+    "dissolvedOxygen": 7.18
+  },
+  {
+    "date": "2023-09-05",
+    "waterLevel": 2.84,
+    "temperature": 27.85,
+    "rainfall": 14.16,
+    "pH": 7.42,
+    "dissolvedOxygen": 7.14
+  },
+  {
+    "date": "2023-09-06",
+    "waterLevel": 2.816,
+    "temperature": 30.33,
+    "rainfall": 32.57,
+    "pH": 7.5,
+    "dissolvedOxygen": 7.34
+  },
+  {
+    "date": "2023-09-07",
+    "waterLevel": 2.803,
+    "temperature": 31.16,
+    "rainfall": 44.22,
+    "pH": 7.2,
+    "dissolvedOxygen": 7.51
+  },
+  {
+    "date": "2023-09-08",
+    "waterLevel": 2.04,
+    "temperature": 26.76,
+    "rainfall": 34.45,
+    "pH": 6.84,
+    "dissolvedOxygen": 7.07
+  },
+  {
+    "date": "2023-09-09",
+    "waterLevel": 2.512,
+    "temperature": 25.39,
+    "rainfall": 13.77,
+    "pH": 7.29,
+    "dissolvedOxygen": 7.47
+  },
+  {
+    "date": "2023-09-10",
+    "waterLevel": 3.087,
+    "temperature": 28.68,
+    "rainfall": 39.52,
+    "pH": 7.09,
+    "dissolvedOxygen": 7.6
+  },
+  {
+    "date": "2023-09-11",
+    "waterLevel": 2.698,
+    "temperature": 25.96,
+    "rainfall": 0.3,
+    "pH": 6.85,
+    "dissolvedOxygen": 6.71
+  },
+  {
+    "date": "2023-09-12",
+    "waterLevel": 3.378,
+    "temperature": 25.65,
+    "rainfall": 15.71,
+    "pH": 7.3,
+    "dissolvedOxygen": 6.83
+  },
+  {
+    "date": "2023-09-13",
+    "waterLevel": 2.426,
+    "temperature": 26.7,
+    "rainfall": 37.83,
+    "pH": 7.27,
+    "dissolvedOxygen": 7.06
+  },
+  {
+    "date": "2023-09-14",
+    "waterLevel": 2.861,
+    "temperature": 34.31,
+    "rainfall": 29.35,
+    "pH": 7.24,
+    "dissolvedOxygen": 8.22
+  },
+  {
+    "date": "2023-09-15",
+    "waterLevel": 3.303,
+    "temperature": 26.17,
+    "rainfall": 35.5,
+    "pH": 6.89,
+    "dissolvedOxygen": 7.11
+  },
+  {
+    "date": "2023-09-16",
+    "waterLevel": 2.458,
+    "temperature": 25.55,
+    "rainfall": 33.06,
+    "pH": 7.41,
+    "dissolvedOxygen": 8.04
+  },
+  {
+    "date": "2023-09-17",
+    "waterLevel": 2.806,
+    "temperature": 30.2,
+    "rainfall": 6.31,
+    "pH": 7.28,
+    "dissolvedOxygen": 8.66
+  },
+  {
+    "date": "2023-09-18",
+    "waterLevel": 2.049,
+    "temperature": 32.22,
+    "rainfall": 0.49,
+    "pH": 7.17,
+    "dissolvedOxygen": 7.07
+  },
+  {
+    "date": "2023-09-19",
+    "waterLevel": 2.554,
+    "temperature": 29.88,
+    "rainfall": 12.18,
+    "pH": 6.97,
+    "dissolvedOxygen": 6.81
+  },
+  {
+    "date": "2023-09-20",
+    "waterLevel": 2.86,
+    "temperature": 30.21,
+    "rainfall": 19.61,
+    "pH": 6.88,
+    "dissolvedOxygen": 7.95
+  },
+  {
+    "date": "2023-09-21",
+    "waterLevel": 2.006,
+    "temperature": 25.94,
+    "rainfall": 42.72,
+    "pH": 7.29,
+    "dissolvedOxygen": 6.98
+  },
+  {
+    "date": "2023-09-22",
+    "waterLevel": 3.23,
+    "temperature": 32.56,
+    "rainfall": 40.05,
+    "pH": 7.32,
+    "dissolvedOxygen": 7.27
+  },
+  {
+    "date": "2023-09-23",
+    "waterLevel": 2.441,
+    "temperature": 32.66,
+    "rainfall": 31.44,
+    "pH": 6.89,
+    "dissolvedOxygen": 6.88
+  },
+  {
+    "date": "2023-09-24",
+    "waterLevel": 3.195,
+    "temperature": 27.84,
+    "rainfall": 26.71,
+    "pH": 7.02,
+    "dissolvedOxygen": 8.49
+  },
+  {
+    "date": "2023-09-25",
+    "waterLevel": 3.031,
+    "temperature": 31.19,
+    "rainfall": 49.34,
+    "pH": 7.26,
+    "dissolvedOxygen": 8.64
+  },
+  {
+    "date": "2023-09-26",
+    "waterLevel": 3.345,
+    "temperature": 29.09,
+    "rainfall": 31.68,
+    "pH": 7.04,
+    "dissolvedOxygen": 6.53
+  },
+  {
+    "date": "2023-09-27",
+    "waterLevel": 2.094,
+    "temperature": 31.13,
+    "rainfall": 33.65,
+    "pH": 7.29,
+    "dissolvedOxygen": 7.48
+  },
+  {
+    "date": "2023-09-28",
+    "waterLevel": 3.129,
+    "temperature": 25.83,
+    "rainfall": 23.73,
+    "pH": 6.89,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-09-29",
+    "waterLevel": 3.092,
+    "temperature": 34.63,
+    "rainfall": 48.37,
+    "pH": 6.81,
+    "dissolvedOxygen": 7.77
+  },
+  {
+    "date": "2023-09-30",
+    "waterLevel": 2.736,
+    "temperature": 27.62,
+    "rainfall": 31.37,
+    "pH": 6.95,
+    "dissolvedOxygen": 7.39
+  },
+  {
+    "date": "2023-10-01",
+    "waterLevel": 2.223,
+    "temperature": 25.34,
+    "rainfall": 39.41,
+    "pH": 7.22,
+    "dissolvedOxygen": 6.7
+  },
+  {
+    "date": "2023-10-02",
+    "waterLevel": 2.242,
+    "temperature": 25.22,
+    "rainfall": 49.31,
+    "pH": 7.3,
+    "dissolvedOxygen": 6.95
+  },
+  {
+    "date": "2023-10-03",
+    "waterLevel": 2.347,
+    "temperature": 25.29,
+    "rainfall": 37.18,
+    "pH": 7.27,
+    "dissolvedOxygen": 8.65
+  },
+  {
+    "date": "2023-10-04",
+    "waterLevel": 3.216,
+    "temperature": 30.14,
+    "rainfall": 33.53,
+    "pH": 7.45,
+    "dissolvedOxygen": 8.72
+  },
+  {
+    "date": "2023-10-05",
+    "waterLevel": 2.355,
+    "temperature": 30.39,
+    "rainfall": 43.88,
+    "pH": 7.04,
+    "dissolvedOxygen": 7.22
+  },
+  {
+    "date": "2023-10-06",
+    "waterLevel": 2.266,
+    "temperature": 34.56,
+    "rainfall": 48.61,
+    "pH": 7.06,
+    "dissolvedOxygen": 7.33
+  },
+  {
+    "date": "2023-10-07",
+    "waterLevel": 3.489,
+    "temperature": 26.62,
+    "rainfall": 41.85,
+    "pH": 7.01,
+    "dissolvedOxygen": 6.5
+  },
+  {
+    "date": "2023-10-08",
+    "waterLevel": 3.027,
+    "temperature": 34.53,
+    "rainfall": 28.86,
+    "pH": 6.89,
+    "dissolvedOxygen": 8.55
+  },
+  {
+    "date": "2023-10-09",
+    "waterLevel": 2.05,
+    "temperature": 32.37,
+    "rainfall": 44.51,
+    "pH": 7.08,
+    "dissolvedOxygen": 7.77
+  },
+  {
+    "date": "2023-10-10",
+    "waterLevel": 2.545,
+    "temperature": 29.65,
+    "rainfall": 19.49,
+    "pH": 6.9,
+    "dissolvedOxygen": 8.08
+  },
+  {
+    "date": "2023-10-11",
+    "waterLevel": 3.048,
+    "temperature": 34.05,
+    "rainfall": 40.56,
+    "pH": 7.37,
+    "dissolvedOxygen": 8.7
+  },
+  {
+    "date": "2023-10-12",
+    "waterLevel": 3.229,
+    "temperature": 26.29,
+    "rainfall": 46.5,
+    "pH": 7.29,
+    "dissolvedOxygen": 8.61
+  },
+  {
+    "date": "2023-10-13",
+    "waterLevel": 3.301,
+    "temperature": 25.71,
+    "rainfall": 36.49,
+    "pH": 7.1,
+    "dissolvedOxygen": 7.93
+  },
+  {
+    "date": "2023-10-14",
+    "waterLevel": 3.188,
+    "temperature": 27.79,
+    "rainfall": 45.25,
+    "pH": 7.1,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-10-15",
+    "waterLevel": 3.242,
+    "temperature": 25.42,
+    "rainfall": 12.91,
+    "pH": 7.04,
+    "dissolvedOxygen": 8.52
+  },
+  {
+    "date": "2023-10-16",
+    "waterLevel": 2.705,
+    "temperature": 32.89,
+    "rainfall": 9.0,
+    "pH": 7.16,
+    "dissolvedOxygen": 7.94
+  },
+  {
+    "date": "2023-10-17",
+    "waterLevel": 3.349,
+    "temperature": 28.86,
+    "rainfall": 14.69,
+    "pH": 7.22,
+    "dissolvedOxygen": 8.51
+  },
+  {
+    "date": "2023-10-18",
+    "waterLevel": 3.449,
+    "temperature": 32.89,
+    "rainfall": 12.45,
+    "pH": 7.46,
+    "dissolvedOxygen": 7.92
+  },
+  {
+    "date": "2023-10-19",
+    "waterLevel": 2.498,
+    "temperature": 28.61,
+    "rainfall": 38.87,
+    "pH": 7.23,
+    "dissolvedOxygen": 6.77
+  },
+  {
+    "date": "2023-10-20",
+    "waterLevel": 2.043,
+    "temperature": 31.61,
+    "rainfall": 27.53,
+    "pH": 7.25,
+    "dissolvedOxygen": 8.02
+  },
+  {
+    "date": "2023-10-21",
+    "waterLevel": 2.478,
+    "temperature": 28.78,
+    "rainfall": 6.77,
+    "pH": 7.09,
+    "dissolvedOxygen": 6.62
+  },
+  {
+    "date": "2023-10-22",
+    "waterLevel": 2.893,
+    "temperature": 29.2,
+    "rainfall": 23.66,
+    "pH": 7.16,
+    "dissolvedOxygen": 7.18
+  },
+  {
+    "date": "2023-10-23",
+    "waterLevel": 3.327,
+    "temperature": 28.46,
+    "rainfall": 41.92,
+    "pH": 7.07,
+    "dissolvedOxygen": 8.04
+  },
+  {
+    "date": "2023-10-24",
+    "waterLevel": 3.326,
+    "temperature": 25.47,
+    "rainfall": 16.64,
+    "pH": 7.48,
+    "dissolvedOxygen": 8.22
+  },
+  {
+    "date": "2023-10-25",
+    "waterLevel": 2.146,
+    "temperature": 32.9,
+    "rainfall": 25.86,
+    "pH": 7.48,
+    "dissolvedOxygen": 8.62
+  },
+  {
+    "date": "2023-10-26",
+    "waterLevel": 3.175,
+    "temperature": 34.72,
+    "rainfall": 20.84,
+    "pH": 6.9,
+    "dissolvedOxygen": 8.28
+  },
+  {
+    "date": "2023-10-27",
+    "waterLevel": 2.665,
+    "temperature": 34.44,
+    "rainfall": 47.84,
+    "pH": 6.86,
+    "dissolvedOxygen": 8.71
+  },
+  {
+    "date": "2023-10-28",
+    "waterLevel": 3.441,
+    "temperature": 29.02,
+    "rainfall": 41.75,
+    "pH": 6.99,
+    "dissolvedOxygen": 6.75
+  },
+  {
+    "date": "2023-10-29",
+    "waterLevel": 2.745,
+    "temperature": 34.91,
+    "rainfall": 40.96,
+    "pH": 7.25,
+    "dissolvedOxygen": 6.84
+  },
+  {
+    "date": "2023-10-30",
+    "waterLevel": 2.584,
+    "temperature": 25.14,
+    "rainfall": 27.04,
+    "pH": 7.14,
+    "dissolvedOxygen": 8.47
+  },
+  {
+    "date": "2023-10-31",
+    "waterLevel": 3.042,
+    "temperature": 28.83,
+    "rainfall": 22.82,
+    "pH": 6.9,
+    "dissolvedOxygen": 6.62
+  },
+  {
+    "date": "2023-11-01",
+    "waterLevel": 2.105,
+    "temperature": 32.16,
+    "rainfall": 27.75,
+    "pH": 7.25,
+    "dissolvedOxygen": 7.6
+  },
+  {
+    "date": "2023-11-02",
+    "waterLevel": 2.805,
+    "temperature": 31.86,
+    "rainfall": 22.47,
+    "pH": 7.41,
+    "dissolvedOxygen": 7.42
+  },
+  {
+    "date": "2023-11-03",
+    "waterLevel": 2.386,
+    "temperature": 31.22,
+    "rainfall": 26.09,
+    "pH": 7.24,
+    "dissolvedOxygen": 7.06
+  },
+  {
+    "date": "2023-11-04",
+    "waterLevel": 2.115,
+    "temperature": 25.14,
+    "rainfall": 16.1,
+    "pH": 7.08,
+    "dissolvedOxygen": 8.93
+  },
+  {
+    "date": "2023-11-05",
+    "waterLevel": 2.482,
+    "temperature": 31.18,
+    "rainfall": 44.89,
+    "pH": 7.04,
+    "dissolvedOxygen": 8.48
+  },
+  {
+    "date": "2023-11-06",
+    "waterLevel": 3.324,
+    "temperature": 32.15,
+    "rainfall": 32.55,
+    "pH": 7.39,
+    "dissolvedOxygen": 8.0
+  },
+  {
+    "date": "2023-11-07",
+    "waterLevel": 2.899,
+    "temperature": 32.11,
+    "rainfall": 15.01,
+    "pH": 7.42,
+    "dissolvedOxygen": 7.03
+  },
+  {
+    "date": "2023-11-08",
+    "waterLevel": 2.089,
+    "temperature": 28.34,
+    "rainfall": 1.57,
+    "pH": 7.35,
+    "dissolvedOxygen": 8.38
+  },
+  {
+    "date": "2023-11-09",
+    "waterLevel": 2.913,
+    "temperature": 33.03,
+    "rainfall": 10.24,
+    "pH": 6.98,
+    "dissolvedOxygen": 6.95
+  },
+  {
+    "date": "2023-11-10",
+    "waterLevel": 3.43,
+    "temperature": 31.61,
+    "rainfall": 25.01,
+    "pH": 7.09,
+    "dissolvedOxygen": 7.86
+  },
+  {
+    "date": "2023-11-11",
+    "waterLevel": 3.238,
+    "temperature": 30.97,
+    "rainfall": 48.98,
+    "pH": 7.05,
+    "dissolvedOxygen": 8.88
+  },
+  {
+    "date": "2023-11-12",
+    "waterLevel": 2.513,
+    "temperature": 34.53,
+    "rainfall": 10.2,
+    "pH": 7.03,
+    "dissolvedOxygen": 8.01
+  },
+  {
+    "date": "2023-11-13",
+    "waterLevel": 3.227,
+    "temperature": 26.76,
+    "rainfall": 25.4,
+    "pH": 7.24,
+    "dissolvedOxygen": 7.01
+  },
+  {
+    "date": "2023-11-14",
+    "waterLevel": 3.143,
+    "temperature": 32.7,
+    "rainfall": 21.27,
+    "pH": 7.12,
+    "dissolvedOxygen": 8.2
+  },
+  {
+    "date": "2023-11-15",
+    "waterLevel": 3.127,
+    "temperature": 25.42,
+    "rainfall": 0.53,
+    "pH": 7.36,
+    "dissolvedOxygen": 7.03
+  },
+  {
+    "date": "2023-11-16",
+    "waterLevel": 3.466,
+    "temperature": 26.34,
+    "rainfall": 5.72,
+    "pH": 7.13,
+    "dissolvedOxygen": 7.17
+  },
+  {
+    "date": "2023-11-17",
+    "waterLevel": 2.975,
+    "temperature": 31.3,
+    "rainfall": 46.05,
+    "pH": 6.83,
+    "dissolvedOxygen": 7.13
+  },
+  {
+    "date": "2023-11-18",
+    "waterLevel": 3.292,
+    "temperature": 31.24,
+    "rainfall": 5.94,
+    "pH": 6.92,
+    "dissolvedOxygen": 7.37
+  },
+  {
+    "date": "2023-11-19",
+    "waterLevel": 3.478,
+    "temperature": 29.54,
+    "rainfall": 19.78,
+    "pH": 6.99,
+    "dissolvedOxygen": 7.65
+  },
+  {
+    "date": "2023-11-20",
+    "waterLevel": 2.87,
+    "temperature": 30.15,
+    "rainfall": 8.37,
+    "pH": 6.84,
+    "dissolvedOxygen": 8.99
+  },
+  {
+    "date": "2023-11-21",
+    "waterLevel": 3.475,
+    "temperature": 31.87,
+    "rainfall": 27.98,
+    "pH": 7.24,
+    "dissolvedOxygen": 7.04
+  },
+  {
+    "date": "2023-11-22",
+    "waterLevel": 3.001,
+    "temperature": 31.0,
+    "rainfall": 20.45,
+    "pH": 6.87,
+    "dissolvedOxygen": 8.19
+  },
+  {
+    "date": "2023-11-23",
+    "waterLevel": 3.374,
+    "temperature": 32.88,
+    "rainfall": 20.9,
+    "pH": 7.18,
+    "dissolvedOxygen": 8.67
+  },
+  {
+    "date": "2023-11-24",
+    "waterLevel": 2.848,
+    "temperature": 29.43,
+    "rainfall": 25.94,
+    "pH": 7.44,
+    "dissolvedOxygen": 8.55
+  },
+  {
+    "date": "2023-11-25",
+    "waterLevel": 3.304,
+    "temperature": 34.03,
+    "rainfall": 8.45,
+    "pH": 7.03,
+    "dissolvedOxygen": 7.5
+  },
+  {
+    "date": "2023-11-26",
+    "waterLevel": 2.196,
+    "temperature": 30.76,
+    "rainfall": 25.25,
+    "pH": 7.36,
+    "dissolvedOxygen": 7.26
+  },
+  {
+    "date": "2023-11-27",
+    "waterLevel": 3.3,
+    "temperature": 32.7,
+    "rainfall": 3.91,
+    "pH": 7.36,
+    "dissolvedOxygen": 8.73
+  },
+  {
+    "date": "2023-11-28",
+    "waterLevel": 2.377,
+    "temperature": 26.42,
+    "rainfall": 31.44,
+    "pH": 7.13,
+    "dissolvedOxygen": 7.78
+  },
+  {
+    "date": "2023-11-29",
+    "waterLevel": 2.715,
+    "temperature": 25.24,
+    "rainfall": 48.17,
+    "pH": 7.04,
+    "dissolvedOxygen": 7.73
+  },
+  {
+    "date": "2023-11-30",
+    "waterLevel": 2.368,
+    "temperature": 34.54,
+    "rainfall": 0.53,
+    "pH": 6.93,
+    "dissolvedOxygen": 7.61
+  },
+  {
+    "date": "2023-12-01",
+    "waterLevel": 2.459,
+    "temperature": 32.04,
+    "rainfall": 2.3,
+    "pH": 7.2,
+    "dissolvedOxygen": 7.63
+  },
+  {
+    "date": "2023-12-02",
+    "waterLevel": 2.44,
+    "temperature": 29.17,
+    "rainfall": 12.94,
+    "pH": 7.19,
+    "dissolvedOxygen": 8.03
+  },
+  {
+    "date": "2023-12-03",
+    "waterLevel": 2.95,
+    "temperature": 28.04,
+    "rainfall": 46.42,
+    "pH": 6.87,
+    "dissolvedOxygen": 7.83
+  },
+  {
+    "date": "2023-12-04",
+    "waterLevel": 2.389,
+    "temperature": 25.32,
+    "rainfall": 11.58,
+    "pH": 7.38,
+    "dissolvedOxygen": 7.19
+  },
+  {
+    "date": "2023-12-05",
+    "waterLevel": 3.083,
+    "temperature": 28.36,
+    "rainfall": 24.35,
+    "pH": 7.0,
+    "dissolvedOxygen": 6.97
+  },
+  {
+    "date": "2023-12-06",
+    "waterLevel": 2.257,
+    "temperature": 26.79,
+    "rainfall": 43.45,
+    "pH": 6.92,
+    "dissolvedOxygen": 8.61
+  },
+  {
+    "date": "2023-12-07",
+    "waterLevel": 3.283,
+    "temperature": 27.92,
+    "rainfall": 7.18,
+    "pH": 7.2,
+    "dissolvedOxygen": 7.89
+  },
+  {
+    "date": "2023-12-08",
+    "waterLevel": 3.058,
+    "temperature": 26.48,
+    "rainfall": 38.28,
+    "pH": 6.84,
+    "dissolvedOxygen": 6.8
+  },
+  {
+    "date": "2023-12-09",
+    "waterLevel": 2.409,
+    "temperature": 28.34,
+    "rainfall": 39.34,
+    "pH": 7.3,
+    "dissolvedOxygen": 8.76
+  },
+  {
+    "date": "2023-12-10",
+    "waterLevel": 2.853,
+    "temperature": 33.49,
+    "rainfall": 0.95,
+    "pH": 7.24,
+    "dissolvedOxygen": 7.81
+  },
+  {
+    "date": "2023-12-11",
+    "waterLevel": 2.381,
+    "temperature": 27.68,
+    "rainfall": 42.63,
+    "pH": 7.15,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-12-12",
+    "waterLevel": 3.208,
+    "temperature": 34.55,
+    "rainfall": 31.89,
+    "pH": 6.82,
+    "dissolvedOxygen": 8.67
+  },
+  {
+    "date": "2023-12-13",
+    "waterLevel": 3.129,
+    "temperature": 30.65,
+    "rainfall": 28.3,
+    "pH": 7.21,
+    "dissolvedOxygen": 8.73
+  },
+  {
+    "date": "2023-12-14",
+    "waterLevel": 3.314,
+    "temperature": 29.03,
+    "rainfall": 5.15,
+    "pH": 7.33,
+    "dissolvedOxygen": 6.9
+  },
+  {
+    "date": "2023-12-15",
+    "waterLevel": 3.066,
+    "temperature": 26.77,
+    "rainfall": 25.52,
+    "pH": 6.82,
+    "dissolvedOxygen": 6.6
+  },
+  {
+    "date": "2023-12-16",
+    "waterLevel": 2.884,
+    "temperature": 30.11,
+    "rainfall": 14.33,
+    "pH": 7.04,
+    "dissolvedOxygen": 6.77
+  },
+  {
+    "date": "2023-12-17",
+    "waterLevel": 2.147,
+    "temperature": 25.2,
+    "rainfall": 7.48,
+    "pH": 7.41,
+    "dissolvedOxygen": 8.72
+  },
+  {
+    "date": "2023-12-18",
+    "waterLevel": 2.741,
+    "temperature": 33.47,
+    "rainfall": 48.67,
+    "pH": 7.0,
+    "dissolvedOxygen": 8.75
+  },
+  {
+    "date": "2023-12-19",
+    "waterLevel": 2.616,
+    "temperature": 29.8,
+    "rainfall": 46.31,
+    "pH": 7.44,
+    "dissolvedOxygen": 7.18
+  },
+  {
+    "date": "2023-12-20",
+    "waterLevel": 3.32,
+    "temperature": 30.38,
+    "rainfall": 26.62,
+    "pH": 7.01,
+    "dissolvedOxygen": 7.65
+  },
+  {
+    "date": "2023-12-21",
+    "waterLevel": 2.796,
+    "temperature": 33.1,
+    "rainfall": 29.79,
+    "pH": 6.84,
+    "dissolvedOxygen": 7.58
+  },
+  {
+    "date": "2023-12-22",
+    "waterLevel": 2.536,
+    "temperature": 29.56,
+    "rainfall": 8.56,
+    "pH": 7.16,
+    "dissolvedOxygen": 6.82
+  },
+  {
+    "date": "2023-12-23",
+    "waterLevel": 2.155,
+    "temperature": 33.85,
+    "rainfall": 3.36,
+    "pH": 7.47,
+    "dissolvedOxygen": 8.81
+  },
+  {
+    "date": "2023-12-24",
+    "waterLevel": 3.141,
+    "temperature": 34.14,
+    "rainfall": 37.26,
+    "pH": 7.37,
+    "dissolvedOxygen": 7.35
+  },
+  {
+    "date": "2023-12-25",
+    "waterLevel": 3.185,
+    "temperature": 32.15,
+    "rainfall": 14.75,
+    "pH": 7.35,
+    "dissolvedOxygen": 8.49
+  },
+  {
+    "date": "2023-12-26",
+    "waterLevel": 2.403,
+    "temperature": 27.31,
+    "rainfall": 30.61,
+    "pH": 7.15,
+    "dissolvedOxygen": 8.15
+  },
+  {
+    "date": "2023-12-27",
+    "waterLevel": 3.41,
+    "temperature": 29.14,
+    "rainfall": 33.78,
+    "pH": 7.33,
+    "dissolvedOxygen": 7.11
+  },
+  {
+    "date": "2023-12-28",
+    "waterLevel": 2.811,
+    "temperature": 31.51,
+    "rainfall": 47.16,
+    "pH": 6.91,
+    "dissolvedOxygen": 7.57
+  },
+  {
+    "date": "2023-12-29",
+    "waterLevel": 3.378,
+    "temperature": 32.9,
+    "rainfall": 8.61,
+    "pH": 6.87,
+    "dissolvedOxygen": 7.12
+  },
+  {
+    "date": "2023-12-30",
+    "waterLevel": 2.038,
+    "temperature": 29.76,
+    "rainfall": 6.16,
+    "pH": 7.44,
+    "dissolvedOxygen": 8.0
+  },
+  {
+    "date": "2023-12-31",
+    "waterLevel": 2.445,
+    "temperature": 25.35,
+    "rainfall": 0.48,
+    "pH": 7.07,
+    "dissolvedOxygen": 8.19
+  }
+]
