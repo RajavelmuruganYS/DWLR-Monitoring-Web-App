@@ -22,7 +22,6 @@ import "../styles/DashboardPage.css";
 
 const COLORS = ["#22c55e", "#facc15", "#ef4444"];
 
-// Dummy data
 const stations = ["Ground 21", "Ground 22", "Ground 23", "Ground 24"];
 const generateDummyData = () => {
   const arr = [];
@@ -46,7 +45,7 @@ export default function DashboardPage() {
   const [prediction, setPrediction] = useState(t("dashboard.loading"));
   const [count, setCount] = useState(0);
 
-  // Animate counter
+
   useEffect(() => {
     let target = 5260;
     let i = 0;

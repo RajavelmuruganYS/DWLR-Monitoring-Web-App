@@ -23,7 +23,7 @@ export default function LoginPage() {
         alert(`Account created for ${name || "User"}!`);
         setIsSignup(false);
       } else {
-        // Fake login credentials
+  
         if (email === "test@dwlr.com" && password === "123456") {
           localStorage.setItem("token", "fake-jwt-token");
           localStorage.setItem("role", role);

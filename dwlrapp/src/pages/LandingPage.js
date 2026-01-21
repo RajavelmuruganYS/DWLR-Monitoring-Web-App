@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../styles/LandingPage.css";
-// ❌ Removed ChatWidget import
+
 
 export default function LandingPage() {
   return (

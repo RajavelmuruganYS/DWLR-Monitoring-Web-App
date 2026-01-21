@@ -1,10 +1,10 @@
-/* Sidebar Container */
+
 .sidebar {
-  position: fixed;          /* Fixes it to the left */
+  position: fixed;          
   top: 0;
   left: 0;
   width: 220px;
-  height: 100vh;            /* Full viewport height */
+  height: 100vh;           
   background: #1f2937;
   color: #fff;
   display: flex;
@@ -12,16 +12,16 @@
   padding: 24px 16px;
   box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
   transition: width 0.3s;
-  z-index: 1000;            /* Ensures it stays above content */
+  z-index: 1000;           
 }
 
-/* Sidebar pushes main content */
+
 .main-content {
-  margin-left: 220px;       /* Prevents overlap */
+  margin-left: 220px;     
   padding: 20px;
 }
 
-/* Logo */
+
 .sidebar-logo {
   font-size: 24px;
   font-weight: bold;
@@ -62,7 +62,6 @@
   font-weight: 600;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .sidebar {
     width: 60px;
@@ -70,7 +69,7 @@
   }
 
   .main-content {
-    margin-left: 60px;      /* Adjust margin when sidebar collapses */
+    margin-left: 60px;     
   }
 
   .sidebar-logo {
@@ -80,7 +79,7 @@
   .sidebar-nav a {
     justify-content: center;
     padding: 10px 0;
-    font-size: 0; /* hide text on collapse */
+    font-size: 0; 
   }
 
   .sidebar-nav a::after {

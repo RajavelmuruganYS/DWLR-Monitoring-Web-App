@@ -1,4 +1,4 @@
-/* Whole Page */
+
 .analytics-page {
   background: #0f172a;
   color: #f1f5f9;
@@ -6,10 +6,10 @@
   font-family: 'Arial', sans-serif;
 }
 
-/* Fix Sidebar */
+
 .sidebar {
   position: fixed;
-  top: 60px; /* height of navbar */
+  top: 60px;
   left: 0;
   bottom: 0;
   width: 250px;
@@ -18,7 +18,7 @@
   overflow-y: auto;
 }
 
-/* Fix Navbar */
+
 .navbar {
   position: fixed;
   top: 0;
@@ -34,17 +34,17 @@
   font-weight: 600;
 }
 
-/* Main content aligned properly */
+
 .analytics-main {
-  margin-left: 250px; /* same as sidebar width */
-  padding: 80px 30px 30px; /* top padding to avoid navbar overlap */
+  margin-left: 250px; 
+  padding: 80px 30px 30px; 
   max-width: 1400px;
   display: flex;
   flex-direction: column;
-  gap: 40px; /* ✅ consistent spacing between sections */
+  gap: 40px; 
 }
 
-/* Title */
+
 .analytics-title {
   font-size: 36px;
   font-weight: 800;
@@ -55,7 +55,7 @@
   -webkit-text-fill-color: transparent;
 }
 
-/* KPI Cards */
+
 .kpi-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -82,7 +82,7 @@
   margin-bottom: 12px;
 }
 
-/* KPI Numbers with animated gradient */
+
 .kpi-card p {
   font-size: 28px;
   font-weight: 800;
@@ -99,12 +99,12 @@
   transition: transform 0.3s ease;
 }
 
-/* ✅ AI Insights Card */
+
 .ai-insights-card {
   background: #1e293b;
   border-radius: 16px;
   padding: 24px;
-  width: 100%; /* ✅ takes full width like charts */
+  width: 100%; 
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
   transition: all 0.3s ease;
   cursor: pointer;
@@ -157,7 +157,7 @@
   line-height: 1.6;
 }
 
-/* Charts Grid */
+
 .charts-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -183,7 +183,6 @@
   grid-column: span 2;
 }
 
-/* Tooltip styling for Recharts */
 .recharts-tooltip-wrapper {
   background: #111827 !important;
   border-radius: 8px;
@@ -191,26 +190,26 @@
   font-size: 12px;
 }
 
-/* Responsive */
+
 @media (max-width: 1024px) {
   .charts-grid {
     grid-template-columns: 1fr;
   }
 
   .analytics-main {
-    margin-left: 60px; /* smaller sidebar in mobile */
+    margin-left: 60px;
     padding: 80px 15px 30px;
   }
 }
 
-/* Animated Gradient Keyframes */
+
 @keyframes gradientAnimation {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
 }
 
-/* Footer override */
+
 footer {
   margin-top: 50px;
 }

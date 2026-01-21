@@ -21,7 +21,7 @@ import "../styles/StationsPage.css";
 const COLORS = ["#22c55e", "#facc15", "#ef4444"];
 
 const cityDatasets = {
-  // ✅ same datasets you shared...
+ 
   Coimbatore: [
     { date: "2023-01-01", station: "CBE-1", waterLevel: 2.8, pH: 7.1, dissolvedOxygen: 6.9, rainfall: 12 },
     { date: "2023-01-02", station: "CBE-2", waterLevel: 2.5, pH: 7.2, dissolvedOxygen: 6.8, rainfall: 5 },
@@ -65,7 +65,7 @@ const cityDatasets = {
     { date: "2023-01-05", station: "MDU-5", waterLevel: 2.3, pH: 7.1, dissolvedOxygen: 6.6, rainfall: 12 },
   ],
 
-  // ... other cities unchanged
+
 };
 
 export default function StationPage() {

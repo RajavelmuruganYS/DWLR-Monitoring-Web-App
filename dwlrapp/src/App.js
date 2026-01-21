@@ -1,27 +1,27 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
-import { useTranslation } from "react-i18next";   // ✅ import translation hook
+import { useTranslation } from "react-i18next";   
 
-// Pages
+
 import LandingPage from "./pages/LandingPage";
 import LoginPage from "./pages/LoginPage";
 import DashboardPage from "./pages/DashboardPage";
 import StationsPage from "./pages/StationsPage";
 import AnalyticsPage from "./pages/AnalyticsPage";
-import AlertsPage from "./pages/AlertsPage";   // ✅ NEW import
+import AlertsPage from "./pages/AlertsPage";  
 
-// Components
-import LanguageSwitcher from "./components/LanguageSwitcher";  // ✅ dropdown component
-import ChatWidget from "./components/ChatWidget";  // ✅ added chatbot
 
-// Protected route for frontend-only login
+import LanguageSwitcher from "./components/LanguageSwitcher";  
+import ChatWidget from "./components/ChatWidget"; 
+
+
 const ProtectedRoute = ({ children }) => {
   const token = localStorage.getItem("token");
   return token ? children : <Navigate to="/login" />;
 };
 
 function App() {
-  const { t } = useTranslation();  // ✅ use translation hook
+  const { t } = useTranslation();  
 
   return (
     <Router>

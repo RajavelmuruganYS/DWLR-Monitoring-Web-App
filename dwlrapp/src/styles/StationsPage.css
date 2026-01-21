@@ -78,7 +78,7 @@
   color: #f9fafb;
 }
 
-/* === Charts === */
+
 .stations-charts-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -95,7 +95,7 @@
   margin-bottom: 10px;
 }
 
-/* === Table === */
+
 .stations-table {
   padding: 20px;
 }

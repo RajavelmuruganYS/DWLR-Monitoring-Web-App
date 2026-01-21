@@ -1,10 +1,10 @@
-/* Navbar Container */
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 12px 32px;
-  background: #1f2937; /* dark gray */
+  background: #1f2937; 
   color: white;
   position: sticky;
   top: 0;
@@ -12,14 +12,13 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-/* Logo */
 .navbar-logo {
   font-size: 24px;
   font-weight: bold;
   letter-spacing: 1px;
 }
 
-/* Center Links */
+
 .navbar-links {
   display: flex;
   gap: 24px;
@@ -36,7 +35,6 @@
   transition: color 0.2s ease-in-out;
 }
 
-/* Hover underline effect */
 .navbar-links a::after {
   content: "";
   position: absolute;
@@ -44,7 +42,7 @@
   bottom: -4px;
   width: 0;
   height: 2px;
-  background: #4f46e5; /* Indigo underline */
+  background: #4f46e5; 
   transition: width 0.3s ease-in-out;
 }
 
@@ -56,7 +54,7 @@
   width: 100%;
 }
 
-/* Active link stays underlined */
+
 .navbar-links a.active {
   color: #fff;
 }
@@ -65,14 +63,14 @@
   width: 100%;
 }
 
-/* Right Section */
+
 .navbar-right {
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
-/* Search Input */
+
 .navbar-search {
   padding: 6px 12px;
   border-radius: 6px;
@@ -86,7 +84,7 @@
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3);
 }
 
-/* Profile */
+
 .navbar-profile {
   position: relative;
   cursor: pointer;
@@ -104,7 +102,7 @@
   transform: scale(1.1);
 }
 
-/* Dropdown */
+
 .dropdown {
   position: absolute;
   top: 50px;

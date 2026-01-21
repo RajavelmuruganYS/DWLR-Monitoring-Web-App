@@ -4,7 +4,7 @@ import Sidebar from "../components/Sidebar";
 import Footer from "../components/Footer";
 import "../styles/AlertsPage.css";
 
-// Types of alerts
+
 const ALERT_TYPES = [
   { type: "safe", msg: "✅ Water level is safe for irrigation." },
   { type: "warning", msg: "⚠️ Forecast shows possible fluctuations." },
@@ -15,7 +15,6 @@ const ALERT_TYPES = [
 export default function AlertsPage() {
   const [alerts, setAlerts] = useState([]);
 
-  // Randomly add alerts
   useEffect(() => {
     const interval = setInterval(() => {
       const randomAlert =
@@ -23,9 +22,9 @@ export default function AlertsPage() {
 
       setAlerts((prev) => [
         { id: Date.now(), ...randomAlert },
-        ...prev.slice(0, 4), // keep max 5
+        ...prev.slice(0, 4), 
       ]);
-    }, 5000); // every 5 sec
+    }, 5000); 
     return () => clearInterval(interval);
   }, []);
 

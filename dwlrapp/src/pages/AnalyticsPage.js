@@ -1,5 +1,5 @@
 import React from "react";
-import { useTranslation } from "react-i18next"; // ✅ translation hook
+import { useTranslation } from "react-i18next"; 
 import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import Footer from "../components/Footer";
@@ -17,13 +17,12 @@ import {
 import "../styles/AnalyticsPage.css";
 import groundwaterData from "../data/coimbatore_groundwater_2023.json";
 
-// ✅ Import AI Insights component
+
 import AiInsights from "../components/AiInsights";
 
 export default function AnalyticsPage() {
-  const { t } = useTranslation(); // ✅ hook
+  const { t } = useTranslation();
 
-  // --- KPI Calculations ---
   const calculateKPI = (data) => {
     const n = data.length;
     const avgWater = (data.reduce((sum, d) => sum + d.waterLevel, 0) / n).toFixed(2);
@@ -35,7 +34,7 @@ export default function AnalyticsPage() {
 
   const kpi = calculateKPI(groundwaterData);
 
-  // --- Placeholder predicted water level for AI/ML demo ---
+
   const predictedWaterLevel = (parseFloat(kpi.avgWater) * 1.01).toFixed(2);
 
   return (
@@ -46,7 +45,7 @@ export default function AnalyticsPage() {
       <div className="analytics-main">
         <h1 className="analytics-title">{t("analytics.analytics_title")}</h1>
 
-        {/* KPI Cards */}
+ 
         <div className="kpi-cards">
           <div className="kpi-card">
             <h3>{t("analytics.avg_water_level")}</h3>
